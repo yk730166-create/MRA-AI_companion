@@ -63,6 +63,15 @@ Read the [privacy guide](https://yk730166-create.github.io/agnes-tachyon/#privac
 
 </details>
 
+## Two songs to try
+
+Turn on music reactions and play one of these in your browser. I’d start with Miku, then switch to Rin if you want something faster.
+
+- [Miku](https://youtu.be/_-2dIuV34cs) by **Anamanaguchi**, featuring Hatsune Miku
+- [Lost One’s Weeping](https://youtu.be/8oBV3jPTW4s) by **Neru**, featuring Kagamine Rin
+
+These are listening recommendations. Neither recording comes with MRA. You can play your own music too.
+
 ## Something broke?
 
 Start with **Check my setup** or [search the fixes](https://yk730166-create.github.io/agnes-tachyon/#support). If an old copy won't start because of a `QtCore` error, run the latest installer again. You don't need to download a DLL separately.
