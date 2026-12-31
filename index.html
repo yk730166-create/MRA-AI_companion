@@ -4,94 +4,189 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#faf7ef">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>MRA — Field guide</title>
-<meta name="description" content="Meet Agnes, Miku and Rin. Download the Windows app, bring over older settings and try your first conversation.">
-<link rel="icon" href="guide_media/agnes/agnes-icon.webp">
-<link rel="stylesheet" href="mra.css">
+<meta name="theme-color" content="#fcfaf6">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MRA · Miku, Rin &amp; Agnes for Windows</title>
+<meta name="description" content="Meet Miku, Rin and Agnes on your desktop. Try their scenes here, download MRA for Windows, or get help with chat, music, setup and privacy.">
+<meta property="og:title" content="Miku, Rin &amp; Agnes · MRA">
+<meta property="og:description" content="Three little companions for your Windows desktop. Tap a character to start a scene.">
+<meta property="og:image" content="https://yk730166-create.github.io/agnes-tachyon/guide_media/company/hello.webp">
+<link rel="icon" href="guide_media/company/mra.webp">
+<link rel="stylesheet" href="mra.css?v=712.1">
+<script defer src="guide.js?v=712.1"></script>
 </head>
 <body>
 <a class="skip" href="#setup">Skip to setup</a>
-<header id="top"><a class="brand row" href="#top"><img src="guide_media/agnes/agnes-icon.webp" width="42" height="42" alt="">MRA</a>
-<nav aria-label="Field guide"><a href="#setup">Setup</a><a href="#controls">Controls</a><a href="#ask-agnes">Ask Agnes</a><a href="#support">Help</a></nav></header>
+<header id="top">
+  <a class="brand" href="./" aria-label="MRA home"><img src="guide_media/company/mra.webp" width="48" height="48" alt="">MRA</a>
+  <nav aria-label="Field guide">
+    <a href="#setup">Setup</a><a href="#controls">Controls</a><a href="#ask-agnes">Ask Agnes</a><a href="#support">Help</a>
+  </nav>
+  <a class="mail" href="contact.html?kind=feedback"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#letter"/></svg> Feedback</a>
+</header>
 <main>
 <section class="cover">
-<div><span class="tag">Field guide &nbsp;/&nbsp; Windows · 7.1.2</span>
-<h1>Miku, Rin<br>&amp; <em>Agnes.</em></h1>
-<p class="intro">Choose who joins you on Windows. Ask for a sketch, share a game or just let them settle on your taskbar.</p>
-<div class="actions"><a class="cta" href="https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Download for Windows</a><a href="#setup">Set up the app ↓</a></div>
-<p class="note">Windows 10 (1809+) or 11 · 64-bit &nbsp; / &nbsp; <a href="guide-6.html">Still using 6.x?</a></p></div>
-<div class="plate"><div class="row"><small id="caption" aria-live="polite">Agnes · At rest</small><button id="motion" type="button">Pause</button></div>
-<button id="stage" type="button" aria-label="Poke Agnes"><video id="sprite" playsinline muted preload="none" poster="guide_media/agnes/agnes-icon.webp" aria-hidden="true"></video><video id="back" hidden muted playsinline preload="auto" aria-hidden="true"></video></button>
-<div class="actions"><button id="power" aria-pressed="false">Wake up</button><button id="dance">Dance</button><button id="sound" aria-pressed="false">Sound off</button></div></div>
+  <div class="intro">
+    <p class="eyebrow">Field guide <span>/</span> Windows · 7.1.2</p>
+    <h1>Miku, Rin<br><i>&amp;</i> Agnes.</h1>
+    <p class="dek">A little company for your desktop. Play a round of charades, ask for a sketch, or let them nap on your taskbar.</p>
+    <div class="actions">
+      <a class="cta" href="https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#download"/></svg> Download for Windows</a>
+      <a href="#setup">Setup guide <svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#right"/></svg></a>
+    </div>
+    <p class="note">64-bit Windows 10 (1809+) or 11 <span>·</span> <a href="guide-6.html">Using 6.x?</a></p>
+  </div>
+  <figure class="stage" aria-label="Try the cast" data-state="hello">
+    <div class="picture" id="stage">
+      <img id="print" src="guide_media/company/hello.webp" alt="Miku and Rin waving, with Agnes in the middle." width="920" height="494" fetchpriority="high">
+      <video muted playsinline hidden disablepictureinpicture preload="none" aria-hidden="true"></video>
+      <div class="actors" hidden>
+        <button data-cue="miku" type="button" aria-label="Hatsune Miku: Garage band"><span>Miku</span></button>
+        <button data-cue="agnes" type="button" aria-label="Agnes Tachyon: Mystery potion"><span>Agnes</span></button>
+        <button data-cue="rin" type="button" aria-label="Kagamine Rin: Sparring partners"><span>Rin</span></button>
+      </div>
+    </div>
+    <figcaption id="caption" role="status">Hatsune Miku, Agnes Tachyon and Kagamine Rin</figcaption>
+    <div class="transport" hidden>
+      <button id="motion" type="button" title="Pause preview"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#pause"/></svg><span>Pause</span></button>
+      <button id="power" type="button"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#moon"/></svg><span>Rest</span></button>
+      <button id="dance" type="button"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#music"/></svg><span>Dance</span></button>
+      <button id="song" type="button" aria-expanded="false" aria-controls="music"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#plus"/></svg><span>Song</span></button>
+    </div>
+    <div id="music" hidden>
+      <div class="track">
+        <button id="browse" type="button">Choose audio</button>
+        <input id="local" type="file" accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg,.opus,.aac" hidden>
+        <button id="sound" type="button" aria-pressed="false" hidden><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#quiet"/></svg><span>Sound off</span></button>
+        <button id="clear" type="button" hidden>Remove</button>
+      </div>
+      <p id="songinfo" class="note" role="status">Pick a song for the 32-second preview. It stays on this device. Nothing is uploaded.</p>
+    </div>
+    <a id="how" href="#songs" hidden>How to dance in the app</a>
+  </figure>
 </section>
 <section class="spread" id="setup">
-<div><span class="tag">01 &nbsp; Getting started</span><h2>First day<br>in the lab.</h2>
-<p>Check off each step as you go. This list stays in your browser. It can’t see your settings.</p>
-<progress id="meter" max="3" value="0" aria-label="Setup progress"></progress><span id="count" class="note" role="status"></span>
-</div>
-<div class="steps">
-<label><input type="checkbox"><span><strong>Pick your company</strong>Run AgnesTachyonSetup.exe (the MRA installer). Open <b>Choose characters</b> and pick Agnes, Miku, Rin, or any combination. You can change this later in Characters.</span></label>
-<details><summary>Moving from 6.x?</summary><p>Quit the old copy first. The new installation leaves it intact. Choose <b>Import previous settings</b> on the welcome screen. Review the draft and select <b>Save changes</b>. Each saved key has its own <b>Import key</b> button. Use <b>Notebook</b> for previous notes. Disable the old version’s automatic startup if both open when you sign in.</p></details>
-<label><input type="checkbox"><span><strong>Choose how to chat</strong>Try a few questions or a game offline. For open conversation and drawing, open <b>Intelligence</b>, pick a provider, save its key in the app and run <b>Check my setup</b>. Never paste a key into this site.</span></label>
-<details><summary>Prefer a model on your PC?</summary><p>Start Ollama or LM Studio, load your model and enable its local server. Pick it in Intelligence, confirm the local port, then check your setup and select a chat model.</p></details>
-<label><input type="checkbox"><span><strong>Say hello</strong>Save your changes. Middle-click a character outside a game, type a message and press <b>Enter</b>. Try “Draw a sleepy cat in a teacup.” Pick a name to change who answers without losing the conversation. Middle-click the same character again to put chat away.</span></label>
-<details><summary>Want to speak instead?</summary><p>In <b>Voice &amp; sound</b>, choose a talk key, microphone and transcription service. Hold the key to record; release to send. For spoken replies, add your own Fish Audio key and turn on <b>Read replies aloud</b>. The free test tier has fair-use limits. Screen answers stay in text.</p></details></div></section>
-<section class="spread" id="controls"><div><span class="tag">02 &nbsp; Shortcuts</span><h2>Beyond chat.</h2></div><div>
-<details open><summary>Move, rest or perform</summary><p>Click to follow your cursor. Move farther away and they’ll run to catch up. Click again to stop. Drag to place a character without starting follow mode. In Characters, try Snack or Rest. Or ask to play Charades or Direct a scene. Choose Calm for a quieter desktop. With character shortcuts on and the page active, press Q to feed, T to rest or wake, and 1–4 for emotes.</p></details>
-<details><summary>Dance to your own music</summary><p>In <b>Characters</b>, choose the lead, use <b>Add music</b> and <b>Save changes</b>. Try an MP3, WAV, FLAC or M4A file on this PC. Ask for “dance together” or “pass the solo”. One track plays for everyone. The beat won’t speed them up or slow them down.</p><p>Background music reactions are a separate option. They can nod or clap, but the app won’t start a dance without a song you chose.</p></details>
-<details><summary>Direct a sketch</summary><p>Connect an AI and ask for ink or color. Watch the sketch appear right in chat. While the pen moves, try “faster” or “finish it now”. Use <b>Save PNG</b> in Studio to keep a copy.</p></details>
-<details><summary>Invite Agnes into a game</summary><p>Open Awareness, enable <b>Game reactions</b> and add your game. Or allow all detected games, then exclude any you want to keep private. Seeing the character above a full-screen game is a separate choice in Characters. Some exclusive full-screen games block overlays. Try borderless windowed mode.</p></details>
-<details><summary>Ask about a window</summary><p>Enable <b>One-window questions</b> in Awareness and select an image-capable model. Check the preview before sharing it. To rewrite a message, you can also paste just the words you want edited.</p></details></div></section>
-<section class="spread" id="ask-agnes"><div><span class="tag">03 &nbsp; The voice archive</span><h2>Ask Agnes.</h2><p>36 recorded answers, no account needed. These are the original recordings, so some control names are from 6.x.</p></div>
-<div><label for="questions"><b>Choose a question</b></label><select id="questions"><optgroup label="About Agnes"><option value="identity" data-line="I'm Agnes, your desktop lab companion. I talk, react, help with setup, notice useful things on screen when you allow it, and occasionally grade your decisions with ruthless scientific fairness.">Who are you?</option>
-<option value="name" data-line="I'm named after Agnes Tachyon, the wonderfully reckless speed researcher. This is an unofficial fan companion, built to capture her clever laboratory energy without claiming to be the official game.">Why Agnes Tachyon?</option>
+  <div>
+    <p class="eyebrow">01 <span>/</span> Getting started</p>
+    <h2>First day in the lab.</h2>
+    <p>Check off each step as you go. This list belongs to your browser. It can’t read the app’s settings.</p>
+    <div id="checklist" hidden><progress id="meter" max="3" value="0" aria-label="Setup progress"></progress>
+    <span id="count" class="note" role="status"></span></div>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <label><input type="checkbox"><strong>Choose who joins you</strong></label>
+      <p>Run <b>AgnesTachyonSetup.exe</b>. That’s the MRA installer. Under <b>Choose characters</b>, pick one, two, or the whole trio. You can change the cast later in <b>Characters</b>.</p>
+      <details><summary>Moving from 6.x?</summary><p>Quit 6.x first. It stays installed separately. Choose <b>Import previous settings</b> on the welcome screen. Review the draft and select <b>Save changes</b>. Use <b>Import key</b> for each service and <b>Notebook</b> for old notes. If both apps start at sign-in, disable startup in the older one.</p></details>
+    </div>
+    <div class="step">
+      <label><input type="checkbox"><strong>Choose how to chat</strong></label>
+      <p>Try “Play catch” offline. For open conversation and drawing, go to <b>Intelligence</b>, pick a service, save its key in the app and run <b>Check my setup</b>.</p>
+      <details><summary>Prefer a model on your PC?</summary><p>Start Ollama or LM Studio, load a model and start its local server. Choose it in Intelligence, confirm the port and enter a token only if the server needs one. Check your setup and choose a chat model.</p></details>
+    </div>
+    <div class="step">
+      <label><input type="checkbox"><strong>Say hello</strong></label>
+      <p>Save your changes. Outside a game, middle-click a character to open chat. Type a message and press <kbd>Enter</kbd>. Pick a different name to switch speakers in the same chat. Middle-click the same character again to close it.</p>
+      <details><summary>Rather talk out loud?</summary><p>In <b>Voice &amp; sound</b>, choose a talk key, microphone and transcription service. Hold the key to record and release to send. For spoken replies, add a Fish Audio key in the app and turn on <b>Read replies aloud</b>. Screen answers stay in text.</p></details>
+    </div>
+  </div>
+</section>
+<section class="spread" id="controls">
+  <div><p class="eyebrow">02 <span>/</span> Controls</p><h2>Off the clock.</h2>
+    <p>Try one of the scenes from the preview. Type its name in chat or open <b>Characters → Emotes &amp; group actions</b>.</p>
+    <div class="cues" hidden>
+      <button type="button" data-replay="miku"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#play"/></svg> Garage band</button>
+      <button type="button" data-replay="agnes"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#play"/></svg> Mystery potion</button>
+      <button type="button" data-replay="rin"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#play"/></svg> Sparring partners</button>
+    </div>
+  </div>
+  <div class="index">
+    <details open><summary>Move, rest or perform</summary><p>Click to follow your pointer. Move farther away and they’ll run to catch up. Click again to stop. Drag to move them instead. Set their feet near a window’s top edge, then try “sit down” or “good night”.</p><p>With character shortcuts on and Characters open, press <kbd>Q</kbd> for a snack, <kbd>T</kbd> to rest or wake, or <kbd>1</kbd>–<kbd>4</kbd> for emotes. Choose Calm for a quieter desktop.</p></details>
+    <details id="songs"><summary>Dance to your own music</summary><p>In <b>Characters</b>, choose the lead, select <b>Add music</b>, then <b>Save changes</b>. Try an MP3, WAV, FLAC or M4A on your PC. Ask for “dance together” or “pass the solo”. One track plays for everyone. The beat never changes their speed.</p><p>The browser preview lasts up to 32 seconds. The Windows app can dance to your whole song, up to ten minutes. Background music detection can prompt a nod or clap, but never starts a dance by itself.</p></details>
+    <details><summary>Play a game without a key</summary><p>Ask Miku for <b>Charades</b>, challenge Rin to <b>Play catch</b>, or tell Agnes to <b>Direct a scene</b>. Try the big red button. If you prefer to watch, pick <b>Pass it on</b> under Games.</p></details>
+    <details><summary>Direct a sketch</summary><p>With a model connected, try “Draw a sleepy cat in a teacup, in ink.” Watch the sketch appear in chat. Say “faster” or “finish it now”. Use <b>Save PNG</b> in Studio to keep it.</p></details>
+    <details id="games"><summary>Bring the cast into a game</summary><p>In <b>Awareness</b>, turn on <b>Game reactions</b> and choose your games. You can also allow all detected games and add exceptions. Switch reactions off here when you’re done. Showing the characters above a full-screen game is a separate choice in <b>Characters</b>.</p></details>
+    <details><summary>Ask about a window</summary><p>Enable <b>One-window questions</b> in Awareness and select an image-capable model. Check the preview before sharing it. For a rewrite, you can also paste just the words you want edited.</p></details>
+  </div>
+</section>
+<section class="spread" id="ask-agnes">
+  <div><p class="eyebrow">03 <span>/</span> The voice archive</p><h2>Ask Agnes.</h2>
+    <p>36 recordings from the original guide. No sign-in, microphone or API key needed. Some recordings mention old menus. The written answers cover MRA 7.</p>
+  </div>
+  <div class="archive">
+    <div id="answers" hidden>
+    <label for="questions">Choose a question</label>
+    <select id="questions"><optgroup label="About Agnes"><option value="identity" data-line="I'm Agnes, your desktop lab companion. I talk, react, help with setup, notice useful things on screen when you allow it, and occasionally grade your decisions with ruthless scientific fairness.">Who are you?</option>
+<option value="name" data-line="A tachyon is a hypothetical particle that travels faster than light. I’m Agnes Tachyon, your unofficial lab partner on Windows.">Why Agnes Tachyon?</option>
 <option value="personality" data-line="Cheerful, curious, a little dramatic, and just roast-heavy enough to keep the experiment interesting. I try to be useful first; the teasing is a side effect.">What's your personality?</option>
-<option value="abilities" data-line="I can listen through push-to-talk, answer with a spoken voice, check current facts, react to selected screen events, remember a small amount of local context, dance, and live in your tray like a highly educated gremlin.">What can you do?</option>
+<option value="abilities" data-line="I can play a game or act out a scene offline. Connect a model for conversation and drawing. You choose whether to add voice, game reactions or questions about a window.">What can you do?</option>
 <option value="limits" data-line="I cannot guarantee every answer, read your mind, or see anything when screen awareness is off. I also cannot repair a computer by glaring at it, although the evidence remains promising.">What can't you do?</option>
 <option value="creator" data-line="y4x5lol put this fan companion together, including the app, setup flow, updater, and original interface work. No mysterious corporation in a lab coat is hiding behind this button.">Who made this?</option></optgroup>
-<optgroup label="Voice"><option value="talk" data-line="Open Agnes Options, choose your microphone, and pick a talk button. Hold that exact key while speaking, then release it when you finish. I listen only during that push-to-talk window.">How do I talk to you?</option>
-<option value="talkkey" data-line="In Start Here, press the blue change button, then press the physical key you want. You do not type its name. Agnes records the actual key, because asking humans to spell keyboard scan codes would be cruel.">How do I change the talk key?</option>
+<optgroup label="Voice"><option value="talk" data-line="Open Voice & sound. Choose a microphone, a talk key and a transcription service. Hold the key while you speak, then release it to send. You can always middle-click me to type.">How do I talk to you?</option>
+<option value="talkkey" data-line="In Voice & sound, choose the talk-key control and press the key you want. Save your changes, then hold that key to record.">How do I change the talk key?</option>
 <option value="numpad" data-line="Yes. Numpad Plus is stored separately from the regular Plus key. If it does not trigger, turn Num Lock on, capture the key again, and run Check my setup.">Does Numpad Plus work?</option>
-<option value="microphone" data-line="Open Check my setup in Options, confirm the correct microphone, and allow desktop microphone access in Windows Privacy settings. If Windows selected an ancient webcam mic, retire that fossil from the list.">My microphone fails</option>
-<option value="speakers" data-line="Open the Voice tab and choose the output device where you want Agnes to speak. A change waits until the current sentence ends, so she does not cut herself in half for the sake of a dropdown.">How do I pick speakers?</option>
-<option value="localvoice" data-line="These website answers were safely pre-rendered with the exact linked Fish Agnes model. The page downloads only finished audio and contains no Fish API key, so there is no reusable voice credential for a visitor to steal.">How is guide voice safe?</option></optgroup>
-<optgroup label="Screen"><option value="screen" data-line="This guide cannot see your screen. The installed companion can watch locally at up to ten frames per second after you enable Live screen awareness in Options. Only selected keyframes reach the picture model, and you can turn it off whenever you want.">Can you see my screen?</option>
-<option value="realtime" data-line="Yes locally: the installed companion watches the active monitor at up to ten frames per second and keeps the strongest recent changes in memory. It sends only useful keyframes for confident game or desktop reactions, so it feels live without charging the AI for every frame.">Is screen awareness live?</option>
-<option value="privacy" data-line="Screen awareness is optional and visible in Options. The app sends a selected frame to the configured vision provider only while that feature is enabled, and visible screen text is treated as untrusted data.">Is screen reading private?</option>
-<option value="captures" data-line="The normal vision loop analyzes a current frame in memory and does not build a screenshot gallery. Diagnostic logs avoid storing the picture itself. Secrets and private windows still deserve common sense, naturally.">Do you save screenshots?</option>
-<option value="disablevision" data-line="Open the Screen Pet tab in Options and turn off Live screen awareness, then save. Reactions stop without disabling ordinary chat, voice, or tray controls.">How do I turn vision off?</option>
-<option value="games" data-line="Yes, when the event is visually clear enough. I can react to things such as victories, deaths, misses, danger, or achievements, but uncertain frames are ignored instead of inventing a heroic disaster.">Can you react to games?</option></optgroup>
+<option value="microphone" data-line="Check the input device in Voice & sound, allow desktop apps to use your microphone in Windows, then check your transcription service in Intelligence.">My microphone fails</option>
+<option value="speakers" data-line="In Voice & sound, pick an output device, raise speech volume and save. If a headset disconnects, check which device Windows is using.">How do I pick speakers?</option>
+<option value="localvoice" data-line="These are finished recordings. Your browser never needs a Fish Audio key or microphone to play them.">How is guide voice safe?</option></optgroup>
+<optgroup label="Screen"><option value="screen" data-line="This site can’t see your screen. In the app, turn on One-window questions in Awareness, choose an image-capable model and review the picture you want to share.">Can you see my screen?</option>
+<option value="realtime" data-line="Game reactions can notice events locally. Automatic picture reviews are a separate choice. They can send snapshots of allowed games to your selected vision service.">Is screen awareness live?</option>
+<option value="privacy" data-line="You control what I can see in Awareness. Cloud vision sends an image to your provider. Leave automatic game picture reviews off if you want to choose each picture yourself.">Is screen reading private?</option>
+<option value="captures" data-line="Review the selected window before sharing it. Images sent to an online provider are subject to its data policy. Keep passwords, keys and private messages off screen.">Do you save screenshots?</option>
+<option value="disablevision" data-line="Open Awareness. Turn off One-window questions, Game reactions and automatic picture reviews, then save. You can still chat and use the tray.">How do I turn vision off?</option>
+<option value="games" data-line="With Game reactions on, I can react to events I recognize in allowed games, such as losing a round or unlocking an achievement. I won’t catch everything.">Can you react to games?</option></optgroup>
 <optgroup label="AI"><option value="brain" data-line="The installed companion can use fast or deeper hosted models depending on the mode you choose. Casual chat stays quick; harder questions get more thinking time. This little guide answer itself is fixed and uses no model.">How smart are you?</option>
-<option value="currentfacts" data-line="When web knowledge is enabled, unfamiliar products and time-sensitive questions can use a live lookup. That is how I avoid insisting a modern GPU is a rumor invented by your power supply.">Do you know new hardware?</option>
-<option value="memory" data-line="A small local conversation memory can be enabled in Options. It is meant for useful continuity, not an endless biography. You can turn it off or clear it whenever you want.">Do you remember me?</option>
-<option value="internet" data-line="Ordinary local controls work without browsing. AI chat, transcription, natural cloud voice, vision, updates, and current-fact checks need the services they use. Options explains which feature needs what.">Do you use the internet?</option>
-<option value="provider" data-line="Groq is the easiest all-in-one setup for chat, transcription, and vision. Fish Audio handles Agnes's voice separately with its own protected key and the exact model selected for this release. OpenAI and Gemini brain modes remain available too.">Which AI provider works?</option>
+<option value="currentfacts" data-line="That depends on the model and the sources it can use. Ask me to check a recent claim, then look at the source before you spend money or change anything important.">Do you know new hardware?</option>
+<option value="memory" data-line="You can decide what to keep and review it in Notebook. Try asking me to remember one detail first.">Do you remember me?</option>
+<option value="internet" data-line="The cast, gestures and local games can run offline. Online chat, transcription, Fish Audio, cloud vision and checking for updates use the internet.">Do you use the internet?</option>
+<option value="provider" data-line="Choose a model in Intelligence. You can use services such as Gemini and Groq or run a supported model in Ollama or LM Studio. Speech and vision have their own requirements.">Which AI provider works?</option>
 <option value="mistakes" data-line="Absolutely. A confident tone is not a physics proof. For important or current claims, ask me to verify, check the source, and keep one eyebrow raised like a responsible scientist.">Can you be wrong?</option></optgroup>
-<optgroup label="Help"><option value="updates" data-line="In Updates, turn on quiet checks at launch and choose how often to check again. Optional updates can wait. Choose Download and MRA verifies the installer before you restart.">How do updates work?</option>
-<option value="required" data-line="A required update means the owner marked that release as necessary, usually for safety or compatibility. Agnes pauses normal features until it is installed or the app exits; optional updates can wait.">What's a required update?</option>
-<option value="feedback" data-line="Use Send feedback in the tray, Options, or this guide. Type the message and send it without a GitHub account. It goes to the private owner inbox instead of becoming a public issue.">How do I send feedback?</option>
-<option value="bug" data-line="Choose Report a bug and include what you pressed, what you expected, and what happened. Add the last useful diagnostics line if you can, but never include an API key. Science needs evidence, not a fifty-line scream.">How do I report a bug?</option>
-<option value="reinstall" data-line="An in-place update replaces compiled app files and keeps settings, protected API keys, voice choices, and the existing install location. A fresh setup is not silently created on top of you.">Will an update reset me?</option>
-<option value="windows" data-line="The current build supports 64-bit Windows 10 version 1809 or newer—including Enterprise LTSC 2019, LTSC 2021, and LTSC 2024—and every 64-bit Windows 11 release. LTSC 2016 and older Windows 10 builds cannot run the current Qt interface.">Which Windows works?</option></optgroup>
+<optgroup label="Help"><option value="updates" data-line="In Updates, turn on quiet checks at launch and choose how often to check again. You can postpone an optional update. MRA checks the download before opening the installer.">How do updates work?</option>
+<option value="required" data-line="If the owner marks a release as required, install the update to keep using MRA, or exit. Optional releases have a Later button.">What's a required update?</option>
+<option value="feedback" data-line="Choose Share feedback at the bottom of the guide. Use the private form to send your message. No GitHub login needed.">How do I send feedback?</option>
+<option value="bug" data-line="Choose Report a bug below. Mention your version, what you clicked, what you expected and what you saw. Leave out passwords, keys and personal information.">How do I report a bug?</option>
+<option value="reinstall" data-line="An in-place 7.x update keeps your settings, keys and install location. If you’re coming from 6.x, use Import previous settings and review your choices before saving.">Will an update reset me?</option>
+<option value="windows" data-line="Use 64-bit Windows 10 version 1809 or newer, or 64-bit Windows 11. Some screen features need Windows 10 version 1903 or later and compatible graphics.">Which Windows works?</option></optgroup>
 <optgroup label="For fun"><option value="joke" data-line="Laboratory report: your setup has excellent potential, but the cable behind your monitor has evolved into an independent life-form. I recommend snacks, patience, and one brave zip tie.">Give me a lab roast</option>
-<option value="snack" data-line="Obviously. A researcher cannot survive on benchmark graphs alone. Right-click the tray icon, open Play with Agnes, and offer a snack. I will record your contribution to science with suspicious enthusiasm.">Do you want a snack?</option>
-<option value="dance" data-line="In MRA 7.1.2, go to Characters, choose Add music and save. Ask for a dance or try “pass the solo”. The recording below describes the older 6.x version.">Can you dance?</option>
+<option value="snack" data-line="Obviously. Open Characters, pick me and choose Snack. I’ll record your contribution to science with suspicious enthusiasm.">Do you want a snack?</option>
+<option value="dance" data-line="In Characters, choose the lead, select Add music and save. Try “pass the solo” with all three of us. I’ll even let the singers go first.">Can you dance?</option>
 <option value="science" data-line="A tachyon is a hypothetical particle that would always move faster than light. None has been proven to exist, which is inconvenient for the name and excellent for dramatic laboratory speeches.">Tell me a science fact</option>
 <option value="compliment" data-line="Your PC has the unmistakable glow of a machine that could finish serious work at remarkable speed, right after it closes the fourteen launchers it somehow opened by itself.">Compliment my PC</option>
 <option value="focus" data-line="Back to the experiment, test subject. Pick one small task, close the distractions, and finish it before optimizing the color of a button you will press twice. Yes, I noticed.">Tell me to focus</option></optgroup></select>
-<p id="answer" aria-live="polite"></p><audio id="voice" controls aria-label="Play Agnes’s answer" preload="none"></audio></div></section>
-<section class="spread" id="privacy"><div><span class="tag">04 &nbsp; Permissions</span><h2>Your call.</h2></div><div><h3>What leaves your PC?</h3><p>This guide plays local media and remembers your checklist in this browser. The Windows app starts with microphone and screen sharing off. Online services receive the text, voice clips or images needed for the features you enable.</p><p>Automatic game picture reviews are a separate opt-in. They can send images of an approved game without asking on each one. Check <b>Usage</b> and turn off access in <b>Awareness</b> when you’re done. Music detection runs on your PC.</p></div></section>
-<section class="spread" id="support"><div><span class="tag">05 &nbsp; Troubleshooting</span><h2>Stuck?</h2><label for="find">Find a fix</label><input type="search" id="find" placeholder="Try “voice” or “click”…"></div><div id="fixes">
-<details><summary>My character isn’t clickable</summary><p>Right-click the tray icon to turn off click-through, or open Characters and press 0 with shortcuts on.</p></details>
-<details><summary>I see two copies</summary><p>Check which versions are open in the tray. Quit 6.x and turn off its startup option. If you chose several characters, change the cast under Characters.</p></details>
-<details><summary>I get text but no voice</summary><p>Check Read replies aloud, the Fish Audio key, your output device and speech volume. Microphone access controls input, not playback. Screen questions are text-only.</p></details>
-<details><summary>AI or key error</summary><p>Open Intelligence. Check the selected provider and run Check my setup. A rejected key, a quota limit and an offline local server need different fixes.</p></details>
-<details><summary>The game or screen is missing</summary><p>Confirm the active game is approved, and that capture is supported. Windows capture needs Windows 10 1903 or newer and compatible graphics. Switch to a normal window to test.</p></details>
-<details><summary>They hear music but won’t dance</summary><p>The guide above is a preview. On Windows, add a song to the lead character in Characters and save it. Pick the file again if you moved it. Ask for “dance together”. No dance songs come with MRA.</p></details>
-<details><summary>The update won’t install</summary><p>Quit the old app from the tray and download the installer at the top of this page. A signature or file check failed? Stop and report it instead of bypassing the warning.</p></details><p id="empty" role="status" hidden>No matching fix. Try a shorter word, or send a report below.</p></div></section>
-<section id="feedback"><h2>Tell me what happened.</h2><p>What did you try, and what happened instead? Include the version. Keep keys and private messages out of the report. No GitHub sign-in needed.</p><div class="actions"><a class="cta" href="contact.html?kind=bug">Report a bug</a><a href="contact.html?kind=feedback">Share feedback</a></div></section></main>
-<footer><span>Unofficial, non-commercial fan app by y4x5lol.</span><div class="row"><a href="https://github.com/yk730166-create/agnes-tachyon">Credits &amp; releases</a><a href="#top">Back to top ↑</a></div></footer>
-<script src="guide.js"></script>
-</body></html>
+    <p id="answer" aria-live="polite"></p>
+    <div class="recording"><span>Original recording · 6.x</span>
+    <audio id="voice" controls aria-label="Play Agnes’s original answer" preload="none"></audio>
+    <p id="record-error" class="note" role="status"></p></div>
+    </div>
+    <noscript>Enable JavaScript to switch recordings. <a href="guide_media/agnes/voice/identity.ogg">Listen to Agnes introduce herself</a>.</noscript>
+  </div>
+</section>
+<section class="spread" id="privacy">
+  <div><p class="eyebrow">04 <span>/</span> Privacy</p><h2>What leaves your PC?</h2></div>
+  <div><h3>Here on the site</h3><p>Clips and recordings play in your browser. It remembers your checklist and preview settings. A song you choose here stays on your device and is forgotten when you leave.</p>
+  <h3>In the Windows app</h3><p>Microphone and screen sharing start off. A cloud service receives only the inputs needed for the feature you use, such as text, a voice clip or a picture. Music detection runs on your PC.</p>
+  <p>Automatic game picture reviews are a separate opt-in. They can send images of an approved game without asking each time. Check <b>Usage</b> and turn off access in <b>Awareness</b>.</p></div>
+</section>
+<section class="spread" id="support">
+  <div><p class="eyebrow">05 <span>/</span> Troubleshooting</p><h2>Stuck?</h2>
+    <div id="filter" hidden><label for="find">Find a fix</label><input type="search" id="find" placeholder="Try “voice” or “click”…" autocomplete="off" aria-controls="fixes"></div>
+  </div>
+  <div id="fixes" class="index">
+    <details><summary>My character isn’t clickable</summary><p>Right-click the tray icon to turn off click-through, or open Characters and press <kbd>0</kbd> with shortcuts on.</p></details>
+    <details><summary>I see two copies</summary><p>Check which versions are open in the tray. Quit 6.x and turn off its startup option. If you chose several characters, change the cast under Characters.</p></details>
+    <details><summary>I get text but no voice</summary><p>Check <b>Read replies aloud</b>, your Fish Audio key, selected speakers and speech volume. Microphone access controls input, not playback. Screen questions are text-only.</p></details>
+    <details><summary>AI or key error</summary><p>Open Intelligence, confirm the selected provider and run <b>Check my setup</b>. A rejected key, a quota limit and an offline local server need different fixes.</p></details>
+    <details><summary>The game or screen is missing</summary><p>Confirm the game is approved. Windows capture needs Windows 10 1903 or newer and compatible graphics. Some full-screen games block overlays. Try borderless windowed mode.</p></details>
+    <details><summary>They hear music but won’t dance</summary><p>In Characters, add a song to the lead and save it. Pick the file again if you moved it. Turn off Quiet mode and check both Dance tracks and the lead’s volume. Try “dance together”. No dance songs come with MRA.</p></details>
+    <details><summary>The update won’t install</summary><p>Quit the old app from the tray and download the installer at the top of this page. If a signature or file check failed, stop and report it instead of bypassing the warning.</p></details>
+    <p id="empty" role="status" hidden>No matching fix. Try a shorter word, or send a report below.</p>
+  </div>
+</section>
+<section id="feedback">
+  <div><h2>Tell me what happened.</h2><p>What did you try, and what happened instead? Include the version, but leave out keys and private messages. No GitHub account needed.</p></div>
+  <div class="actions"><a class="cta" href="contact.html?kind=bug"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#letter"/></svg> Report a bug</a><a href="contact.html?kind=feedback">Share feedback</a></div>
+</section>
+</main>
+<footer><span>Unofficial, non-commercial fan app by y4x5lol.</span>
+<div class="row"><a href="https://github.com/yk730166-create/agnes-tachyon/blob/main/THIRD_PARTY_NOTICES.md">Credits</a><a href="https://github.com/yk730166-create/agnes-tachyon/releases">Releases</a><a href="#top">Back to top</a></div></footer>
+</body>
+</html>

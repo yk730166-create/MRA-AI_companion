@@ -4,20 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#faf7ef">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>MRA · Contact</title>
-<meta name="description" content="Meet Agnes, Miku and Rin. Download the Windows app, bring over older settings and try your first conversation.">
-<link rel="icon" href="guide_media/agnes/agnes-icon.webp">
-<link rel="stylesheet" href="mra.css"></head><body><header><a class="brand row" href="./"><img src="guide_media/agnes/agnes-icon.webp" width="42" height="42" alt="">MRA</a><a href="./#support">Field guide</a></header>
-<main><section class="spread">
-<div><span class="tag">Miku · Rin · Agnes</span><h1 id="heading">Write to me.</h1><p id="help"></p><p class="note">Draft here, then paste into the private form and press Send. No GitHub account needed. Prefer to write there? <a id="direct" target="_blank" rel="noopener noreferrer">Open the form</a>.</p><p class="note">Don’t include passwords, API keys, private chats or file paths.</p></div>
-<form id="letter" novalidate><fieldset id="editor" disabled>
-<legend>What’s this about?</legend><div class="row"><label><input type="radio" name="kind" value="feedback" checked> Feedback</label><label><input type="radio" name="kind" value="bug"> Bug report</label></div>
-<label for="message"><b id="subject">Your message</b></label>
-<textarea name="message" rows="8" id="message" minlength="3" maxlength="6000" required aria-describedby="counter result" autocomplete="off"></textarea>
-<div class="note" id="counter">0 / 6,000</div>
-<div class="actions"><button class="cta" type="submit" id="send">Copy draft</button><a id="next" target="_blank" rel="noopener noreferrer">Open form</a></div></fieldset>
-<p role="status" id="result" tabindex="-1"></p>
-</form></section></main>
-<script src="contact.js?v=2"></script></body></html>
+<meta name="theme-color" content="#fcfaf6">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MRA · Write to y4x5lol</title>
+<meta name="description" content="Share feedback about Miku, Rin and Agnes, or tell me what went wrong. No GitHub sign-in required.">
+<link rel="icon" href="guide_media/company/mra.webp">
+<link rel="stylesheet" href="mra.css?v=712.1">
+<script defer src="contact.js?v=712.1"></script>
+</head>
+<body class="contact">
+<header>
+  <a class="brand" href="./" aria-label="MRA home"><img src="guide_media/company/mra.webp" width="48" height="48" alt="">MRA</a>
+  <a class="mail" href="./#support"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#back"/></svg> Back to help</a>
+</header>
+<main>
+<section class="spread">
+  <div>
+    <p class="eyebrow">MRA <span>/</span> Field notes</p>
+    <h1 id="heading">Write to me.</h1>
+    <p id="help">Have a suggestion or found something broken?</p>
+    <p class="note">You can <a id="direct" href="https://script.google.com/macros/s/AKfycbx_GQp8ksRpW5EaDfavv-XgbrJEBPSC9C9AsTI9rRcfDlyHkCbdT6vbrlTlq9KZM_6saw/exec?kind=feedback&amp;surface=guide&amp;version=7.1.2" target="_blank" rel="noopener noreferrer">write directly in the private form</a>. No GitHub sign-in needed.</p>
+    <img class="companions" src="guide_media/company/hello.webp" alt="" width="920" height="494">
+  </div>
+  <form id="letter" novalidate>
+    <fieldset id="editor" disabled>
+      <legend>What’s this about?</legend>
+      <div class="row">
+        <label><input type="radio" name="kind" value="feedback" checked> Feedback</label>
+        <label><input type="radio" name="kind" value="bug"> Bug report</label>
+      </div>
+      <label for="message" id="subject">Your draft</label>
+      <p id="caution" class="note">Leave out passwords, keys, private chats and file paths.</p>
+      <textarea name="message" rows="7" id="message" minlength="3" maxlength="6000" required aria-describedby="caution counter result" autocomplete="off"></textarea>
+      <div id="counter" class="note">0 / 6,000</div>
+      <div class="actions">
+        <button class="cta" type="submit" id="send"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#copy"/></svg><span>Copy draft</span></button>
+        <a id="next" target="_blank" rel="noopener noreferrer">Open form <svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#right"/></svg></a>
+      </div>
+    </fieldset>
+    <p id="result" role="status"></p>
+    <p class="note">To send, paste your draft in the form and press <b>Send</b> there. This page doesn’t submit or store your message.</p>
+    <noscript><p>Please use the private form linked above. Choose Bug report or Feedback there.</p></noscript>
+  </form>
+</section>
+</main>
+<footer><span>MRA · An unofficial fan app by y4x5lol.</span><a href="./#privacy">Privacy</a></footer>
+</body>
+</html>

@@ -8,6 +8,10 @@ Hatsune Miku and Kagamine Rin are characters of Crypton Future Media, INC. The m
 
 MRA renders the supplied Agnes character pack by Kritzkingvoid (Kurt Velasco) with its own Rust renderer. This release contains the rendered character packs, short sound effects and guide answers. It does not contain the Desktop Gremlin executable, raw 3D models or dance tracks. The installer includes the full credits and license notices under `media\notices`, including `Fan-app.txt`, `Songs.txt` and `Rust.txt`.
 
+## Field guide
+
+The trio in the guide, the 404 page and the repository artwork comes from the same credited character packs. I rendered the scenes with MRA’s desktop animation code. The films are silent. If you choose a song for the dance preview, your browser plays it locally. The archived Agnes answers are separate voice recordings.
+
 ## Historical notices · August 2026
 
 The older runtime, licensing and installation notes below describe the earlier releases, not the 7.1.2 installer.

@@ -18,6 +18,8 @@ I kept seeing the same few seconds of a dance over and over. So I gave Miku and 
 | **Direct a scene** | Pick the prop and the ending. Give Agnes the big red button. |
 | **Charades** or **Play catch** | Short games you can play without an AI key. |
 
+[The guide](https://yk730166-create.github.io/agnes-tachyon/) now has the whole trio. Tap any of them to start a different scene. The 32-second dance is silent unless you choose a song from your device. Adding one in the browser doesn’t change the app.
+
 Background listening stays optional. It can get a nod or a clap, but it won't pick a song or start one of these routines.
 
 I also fixed replies getting interrupted, stale provider checks, drawing controls getting cut off in the little chat window and game reactions resetting when you moved a window. The installer removes the old bundled tracks only if they're unchanged. It leaves your own files, settings and saved keys alone.

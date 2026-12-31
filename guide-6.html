@@ -8,7 +8,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="description" content="A private, locally running quick-start guide for Agnes Tachyon AI Companion.">
   <link rel="icon" type="image/webp" href="guide_media/agnes/agnes-icon.webp">
-  <title>Agnes // Setup Lab</title>
+  <title>Agnes 6.x · Archived setup guide</title>
   <script>document.documentElement.classList.add("js");</script>
   <style>
     :root {
@@ -529,6 +529,9 @@
 
     h1 .gradient-text {
       display: block;
+      padding-block: .04em .18em;
+      margin-bottom: -.18em;
+      line-height: 1.22;
       background: linear-gradient(100deg, #91caff 4%, #67b6ff 43%, #55edda 90%);
       background-clip: text;
       color: transparent;
@@ -1006,21 +1009,10 @@
 
     .agnes-video-stack::before {
       position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 42%;
-      aspect-ratio: 1;
-      border: 1px solid rgba(88, 227, 219, 0.26);
-      border-radius: 50%;
-      background:
-        radial-gradient(circle at 50% 38%, rgba(212, 122, 69, 0.62) 0 16%, transparent 17%),
-        radial-gradient(ellipse at 50% 62%, rgba(237, 247, 239, 0.55) 0 26%, transparent 27%),
-        radial-gradient(circle, rgba(66, 218, 218, 0.12), transparent 68%);
-      box-shadow: 0 0 38px rgba(71, 236, 220, 0.12);
+      inset: 0;
+      background: center / contain no-repeat url("guide_media/company/resting-guide.webp");
       content: "";
-      opacity: 0.78;
-      transform: translate(-50%, -50%);
-      transition: opacity 220ms ease;
+      opacity: 1;
     }
 
     .agnes-video-stack.ready::before {
@@ -1037,7 +1029,7 @@
       opacity: 0;
       transform: translateZ(0) scale(0.995);
       backface-visibility: hidden;
-      transition: opacity 150ms linear, transform 320ms var(--ease-smooth);
+      transition: transform 320ms var(--ease-smooth);
       will-change: opacity, transform;
     }
 
@@ -3242,7 +3234,7 @@
   <main id="top">
     <section class="hero" data-reveal>
       <div class="hero-copy">
-        <span class="eyebrow">Configuration overview</span>
+        <a class="eyebrow" href="index.html">6.x archive · Back to MRA 7</a>
         <h1>Bring <span class="gradient-text">Agnes online.</span></h1>
         <p>
           Configure AI access, audio, screen awareness, and the animated Agnes
@@ -3281,8 +3273,8 @@
           <div class="agnes-video-stack" id="agnesVideoStack">
             <video class="agnes-sprite" id="agnesPlayerA" muted playsinline preload="auto"></video>
             <video class="agnes-sprite" id="agnesPlayerB" muted playsinline preload="metadata"></video>
-            <audio id="agnesDanceEmote1" preload="metadata" src="guide_media/agnes/emote1.ogg" hidden></audio>
-            <audio id="agnesDanceEmote3" preload="metadata" src="guide_media/agnes/emote3.ogg" hidden></audio>
+            <audio id="agnesDanceEmote1" preload="none" src="guide_media/agnes/emote1.ogg" hidden></audio>
+            <audio id="agnesDanceEmote3" preload="none" src="guide_media/agnes/emote3.ogg" hidden></audio>
           </div>
         </div>
         <span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
@@ -4314,10 +4306,11 @@
 
         const failLoad = () => {
           if (token !== agnesAnimationToken) return;
-          resetAgnesPlayer(incoming);
+          agnesAnimationToken += 1;
+          stopAgnesMusic();
+          showAgnesPoster();
           agnesBusy = false;
           setAgnesMode("RETRY");
-          if (!outgoing) showAgnesPoster();
         };
 
         const beginPlayback = () => {
@@ -4370,7 +4363,7 @@
         stopAgnesMusic();
         agnesBusy = true;
         playAgnes(name, { loop: true });
-        audio.volume = 0.58;
+        audio.volume = 0.30;
         audio.currentTime = 0;
         audio.onended = finishAgnesMusicDance;
         audio.onerror = finishAgnesMusicDance;
@@ -4465,6 +4458,10 @@
           window.clearTimeout(agnesAutoTimer);
           agnesBusy = false;
           setAgnesMode("PAUSED");
+        } else if (!labCore.classList.contains("core-online")) {
+          showAgnesPoster();
+          agnesBusy = false;
+          setAgnesMode("RESTING");
         } else if (!agnesInitialized && document.readyState === "complete") {
           agnesInitialized = true;
           playAgnes("idle", { loop: true });
@@ -4492,7 +4489,7 @@
         setCoreOnline(false);
       }
       const startAgnesRenderer = () => {
-        if (agnesInitialized || !agnesMotionAllowed()) return;
+        if (agnesInitialized || !agnesMotionAllowed() || !labCore.classList.contains("core-online")) return;
         agnesInitialized = true;
         playAgnes("idle", { loop: true });
         scheduleAgnesDance();
@@ -4500,7 +4497,7 @@
       window.setTimeout(startAgnesRenderer, 20);
 
       labCore.addEventListener("pointerenter", () => {
-        if (agnesBusy || !agnesMotionAllowed()) return;
+        if (agnesBusy || !agnesMotionAllowed() || !labCore.classList.contains("core-online")) return;
         agnesInitialized = true;
         window.clearTimeout(agnesAutoTimer);
         agnesBusy = true;

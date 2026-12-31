@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="guide_media/agnes/agnes-icon.webp" width="88" height="88" alt="Agnes Tachyon">
+  <a href="https://yk730166-create.github.io/agnes-tachyon/"><img src="guide_media/company/hello.webp" width="520" alt="Miku and Rin introducing Agnes on the field guide stage"></a>
   <h1>MRA</h1>
   <p>Miku, Rin and Agnes on your Windows desktop.</p>
   <p>
@@ -9,7 +9,9 @@
   </p>
 </div>
 
-I wanted Agnes to hang out on my desktop while I played. Now she can watch a game with me, help me figure out an error, or sit on a cardboard box and draw a cat. If you just installed her, start with the cat.
+I started this because I wanted Agnes on my desktop while I played. Then Miku and Rin moved in. Now I have three people sitting on my taskbar and somehow I’m the one who has to find the missing cookie.
+
+**[Try them in your browser](https://yk730166-create.github.io/agnes-tachyon/)** before downloading. Tap Miku for a garage band, Rin for a sparring match or Agnes for a slightly questionable experiment. **Dance** plays a 32-second preview. Use **+ Song** if you want to hear your own track with it. The file stays in your browser.
 
 **[7.1.2 · Pick a song, pass the solo](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.2)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
@@ -38,7 +40,7 @@ I wanted Agnes to hang out on my desktop while I played. Now she can watch a gam
 <details>
 <summary><strong>Which keys do I need?</strong></summary>
 
-You don't need every service. Start with the row that matches how you want to use Agnes.
+You don't need every service. Start with the row that matches what you want to do.
 
 | Feature | What to set up |
 | :--- | :--- |
@@ -59,7 +61,7 @@ The [guided setup](https://yk730166-create.github.io/agnes-tachyon/#setup) walks
 - Keys saved in the app are stored in Windows Credential Manager. Don't paste them into chat or a report.
 - When you use a cloud service, it receives the input it needs: your message, a voice recording for transcription, reply text for speech, or a picture for vision. Screen awareness is off until you enable it.
 - Local music detection is separate from the microphone. The usage monitor tracks requests and lets you limit automatic picture reviews.
-- The [36 questions in Setup Lab](https://yk730166-create.github.io/agnes-tachyon/#ask-agnes) play recorded answers. They don't need your AI key.
+- [Ask Agnes in the guide](https://yk730166-create.github.io/agnes-tachyon/#ask-agnes) has 36 original voice recordings and updated written answers. It doesn't need your AI key.
 
 Read the [privacy guide](https://yk730166-create.github.io/agnes-tachyon/#privacy) before turning on screen access.
 
@@ -78,7 +80,7 @@ These are listening recommendations. Neither recording comes with MRA. You can p
 
 Start with **Check my setup** or [search the fixes](https://yk730166-create.github.io/agnes-tachyon/#support). If an old copy won't start because of a `QtCore` error, run the latest installer again. You don't need to download a DLL separately.
 
-If you're still stuck, [send me a bug report](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=feedback). No GitHub account needed. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
+If you're still stuck, [send me a bug report](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=feedback). You can write directly in the private form without a GitHub account. If you draft in the guide, copy it into the form and press Send there. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
 
 ---
 
@@ -86,6 +88,6 @@ If you're still stuck, [send me a bug report](https://yk730166-create.github.io/
 
 An unofficial, non-commercial fan app by **y4x5lol**. Agnes Tachyon and Umamusume belong to Cygames and their respective rightsholders. The original desktop character pack is by [Kritzkingvoid](https://github.com/Kritzkingvoid/Desktop_Gremlin). Hatsune Miku and Kagamine Rin belong to Crypton Future Media, INC. The voices are community models, not official performances.
 
-Miku and Rin in 7.1.2 use [Substance Miku](https://sketchfab.com/3d-models/substance-miku-c82070799db14f2088691e6cd0195001) by [keiichiisozaki](https://sketchfab.com/keiichiisozaki) and [Default Rin](https://sketchfab.com/3d-models/default-rin-8fa40bb334b84d0d9e35c0ab48f3be5d) by [Project World](https://sketchfab.com/oscar3dmodel) (雨宮レン in the source file). Both models are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I adapted their poses, rigs, expressions, lighting and movement for the desktop and composed the icon and installer artwork with Agnes. Neither artist endorses MRA. Earlier 7.x builds used models by cham ([Piapro](https://piapro.jp/license/pcl)).
+Miku and Rin in 7.1.2 use [Substance Miku](https://sketchfab.com/3d-models/substance-miku-c82070799db14f2088691e6cd0195001) by [keiichiisozaki](https://sketchfab.com/keiichiisozaki) and [Default Rin](https://sketchfab.com/3d-models/default-rin-8fa40bb334b84d0d9e35c0ab48f3be5d) by [Project World](https://sketchfab.com/oscar3dmodel) (雨宮レン in the source file). Both models are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I adapted their poses, rigs, expressions, lighting and movement for the desktop and composed the icon, installer artwork and guide performances with Agnes. Neither artist endorses MRA. Earlier 7.x builds used models by cham ([Piapro](https://piapro.jp/license/pcl)).
 
 [Project license](PROJECT_LICENSE.txt) · [Credits and notices](THIRD_PARTY_NOTICES.md) · [Asset notes](RIGHTS_AUDIT.md)
