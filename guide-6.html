@@ -744,7 +744,10 @@
       margin: 0;
       padding: 0;
       border: 0;
-      background: transparent;
+      background: #343b59 center / cover no-repeat url("guide_media/company/platform-bay.webp");
+      border-radius: 14px;
+      overflow: hidden;
+      isolation: isolate;
       color: inherit;
       cursor: pointer;
       transform: translateY(var(--core-base-y));
@@ -752,115 +755,21 @@
       appearance: none;
     }
 
-    .lab-stage:hover .core-glow,
-    .lab-stage:focus-visible .core-glow {
-      opacity: 1;
-      filter: blur(7px) brightness(1.18);
-    }
-
     .lab-stage:focus-visible {
-      outline: 0;
-    }
-
-    .lab-stage:focus-visible::after {
-      position: absolute;
-      inset: 3%;
-      border: 2px solid rgba(133, 211, 255, 0.82);
-      border-radius: 50%;
-      box-shadow:
-        0 0 0 5px rgba(75, 154, 255, 0.1),
-        0 0 28px rgba(71, 236, 220, 0.18);
-      content: "";
-      pointer-events: none;
+      outline: 3px solid #97f1ff;
+      outline-offset: 5px;
     }
 
     .lab-stage.charged {
       animation: core-jump 780ms var(--ease-smooth);
     }
 
-    .lab-stage.charged .orbit {
-      border-color: rgba(105, 229, 255, 0.52);
-      animation-duration: 1.25s;
-    }
-
-    .lab-stage.charged .orbit.second {
-      animation-duration: 0.8s;
-    }
-
-    .lab-stage.charged .core-glow {
-      background: radial-gradient(circle, rgba(138, 255, 236, 0.52), rgba(69, 143, 255, 0.12) 48%, transparent 70%);
-      animation: core-glow-charge 780ms var(--ease-smooth);
-    }
-
     .lab-stage.powering-down {
       animation: core-power-down 820ms var(--ease-smooth);
     }
 
-    .lab-stage.powering-down::before {
-      position: absolute;
-      inset: 11%;
-      border: 1px solid rgba(105, 229, 255, 0.5);
-      border-radius: 50%;
-      box-shadow:
-        0 0 36px rgba(71, 236, 220, 0.2),
-        inset 0 0 30px rgba(94, 179, 255, 0.12);
-      content: "";
-      pointer-events: none;
-      animation: core-offline-ring 820ms var(--ease-smooth) both;
-    }
-
-    .lab-stage.powering-down .orbit {
-      animation: core-orbit-shutdown 820ms var(--ease-smooth) both;
-    }
-
-    .lab-stage.powering-down .orbit.second {
-      animation-direction: reverse;
-    }
-
-    .lab-stage.powering-down .core-glow {
-      background: radial-gradient(circle, rgba(113, 255, 225, 0.5), rgba(55, 142, 255, 0.16) 48%, transparent 72%);
-      animation: core-glow-shutdown 820ms var(--ease-smooth) both;
-    }
-
     .lab-stage.powering-down .agnes-guide-mascot {
       animation: companion-power-down 820ms var(--ease-smooth) both;
-    }
-
-    .lab-stage.core-online::before {
-      position: absolute;
-      inset: 11%;
-      border: 1px solid rgba(92, 255, 225, 0.48);
-      border-radius: 50%;
-      box-shadow:
-        0 0 34px rgba(71, 236, 220, 0.22),
-        inset 0 0 32px rgba(94, 179, 255, 0.14);
-      content: "";
-      pointer-events: none;
-      animation: core-online-ring 2.8s ease-in-out infinite;
-    }
-
-    .lab-stage.core-online .orbit {
-      border-color: rgba(105, 229, 255, 0.46);
-      box-shadow: 0 0 26px rgba(61, 166, 255, 0.12);
-      animation-duration: 6s;
-    }
-
-    .lab-stage.core-online .orbit.second {
-      border-color: rgba(87, 255, 220, 0.4);
-      animation-duration: 3.4s;
-    }
-
-    .lab-stage.core-online .core-glow {
-      opacity: 1;
-      background: radial-gradient(circle, rgba(113, 255, 225, 0.54), rgba(55, 142, 255, 0.18) 48%, transparent 72%);
-      filter: blur(7px) brightness(1.2);
-      animation: core-online-glow 2.4s ease-in-out infinite;
-    }
-
-    .lab-stage.core-online .agnes-guide-mascot {
-      filter:
-        drop-shadow(0 22px 30px rgba(13, 38, 82, 0.44))
-        drop-shadow(0 0 24px rgba(71, 236, 220, 0.3));
     }
 
     .lab-stage.core-online .core-hint {
@@ -919,55 +828,6 @@
       animation: spark-flight 760ms var(--ease-smooth) forwards;
     }
 
-    .orbit {
-      position: absolute;
-      inset: 5%;
-      border: 1px solid rgba(101, 174, 255, 0.18);
-      border-radius: 50%;
-      animation: orbit 15s linear infinite;
-    }
-
-    .orbit::before,
-    .orbit::after {
-      position: absolute;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--cyan);
-      box-shadow: 0 0 18px var(--cyan);
-      content: "";
-    }
-
-    .orbit::before {
-      top: 18%;
-      left: 4%;
-    }
-
-    .orbit::after {
-      right: 7%;
-      bottom: 15%;
-      width: 7px;
-      height: 7px;
-      background: var(--blue);
-      box-shadow: 0 0 16px var(--blue);
-    }
-
-    .orbit.second {
-      inset: 18%;
-      animation-direction: reverse;
-      animation-duration: 9s;
-    }
-
-    .core-glow {
-      position: absolute;
-      inset: 21%;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(67, 220, 255, 0.29), rgba(53, 117, 230, 0.06) 48%, transparent 70%);
-      filter: blur(5px);
-      transition: opacity 320ms ease, filter 320ms ease, background 420ms ease;
-      animation: breathe 3.2s ease-in-out infinite;
-    }
-
     .agnes-guide-mascot {
       position: absolute;
       top: 8%;
@@ -982,18 +842,13 @@
 
     .agnes-guide-mascot::before {
       position: absolute;
-      right: 13%;
-      bottom: 8%;
-      left: 13%;
-      height: 14%;
-      border: 1px solid rgba(80, 231, 226, 0.32);
-      border-radius: 50%;
-      background: radial-gradient(ellipse, rgba(61, 191, 255, 0.2), rgba(38, 99, 184, 0.06) 56%, transparent 72%);
-      box-shadow: 0 0 28px rgba(71, 236, 220, 0.16), inset 0 0 18px rgba(91, 181, 255, 0.14);
+      bottom: 0;
+      left: 30%;
+      width: 40%;
+      height: 6%;
+      background: radial-gradient(ellipse, rgba(29, 18, 41, .44), transparent 71%);
       content: "";
       pointer-events: none;
-      transform: perspective(160px) rotateX(68deg);
-      animation: hologram-floor 2.8s ease-in-out infinite;
     }
 
     .agnes-video-stack {
@@ -1098,18 +953,6 @@
       border-color: rgba(81, 243, 219, 0.52);
       color: #a4fff0;
       box-shadow: 0 0 20px rgba(71, 236, 220, 0.16);
-    }
-
-    .lab-stage.speaking .core-glow {
-      opacity: 1;
-      filter: blur(6px) brightness(1.28);
-      animation-duration: 1.2s;
-    }
-
-    .lab-stage:hover .agnes-guide-mascot {
-      filter:
-        drop-shadow(0 24px 34px rgba(13, 38, 82, 0.48))
-        drop-shadow(0 0 18px rgba(71, 236, 220, 0.2));
     }
 
     .agnes-console {
@@ -2382,18 +2225,6 @@
       50% { opacity: 0.58; transform: scale(0.82); }
     }
 
-    @keyframes orbit {
-      to { transform: rotate(360deg); }
-    }
-
-    @keyframes breathe {
-      50% { opacity: 0.65; transform: scale(1.16); }
-    }
-
-    @keyframes hologram-floor {
-      50% { opacity: 0.62; transform: perspective(160px) rotateX(68deg) scale(1.08); }
-    }
-
     @keyframes voice-bar {
       to { height: 20px; filter: brightness(1.25); }
     }
@@ -2439,44 +2270,11 @@
       62% { transform: translateY(calc(var(--core-base-y) + 1%)) scale(0.99); }
     }
 
-    @keyframes core-glow-charge {
-      0%, 100% { opacity: 0.75; transform: scale(1); }
-      45% { opacity: 1; transform: scale(1.35); }
-    }
-
-    @keyframes core-online-ring {
-      0%, 100% { opacity: 0.48; transform: scale(0.96) rotate(0); }
-      50% { opacity: 1; transform: scale(1.035) rotate(3deg); }
-    }
-
-    @keyframes core-online-glow {
-      0%, 100% { opacity: 0.82; transform: scale(0.96); }
-      50% { opacity: 1; transform: scale(1.13); }
-    }
-
     @keyframes core-power-down {
       0% { transform: translateY(var(--core-base-y)) scale(1); }
       36% { transform: translateY(var(--core-base-y)) scale(1.035); }
       70% { transform: translateY(calc(var(--core-base-y) + 1.5%)) scale(0.975); }
       100% { transform: translateY(var(--core-base-y)) scale(1); }
-    }
-
-    @keyframes core-offline-ring {
-      0% { opacity: 1; transform: scale(1.04); }
-      55% { opacity: 0.72; }
-      100% { opacity: 0; transform: scale(0.68) rotate(-8deg); }
-    }
-
-    @keyframes core-orbit-shutdown {
-      0% { opacity: 1; filter: brightness(1.25); }
-      45% { opacity: 0.85; transform: rotate(120deg) scale(0.92); }
-      100% { opacity: 0.42; filter: brightness(0.72); transform: rotate(210deg) scale(0.84); }
-    }
-
-    @keyframes core-glow-shutdown {
-      0% { opacity: 1; filter: blur(7px) brightness(1.2); transform: scale(1.12); }
-      38% { opacity: 0.88; transform: scale(0.9); }
-      100% { opacity: 0.3; filter: blur(10px) brightness(0.72); transform: scale(0.62); }
     }
 
     @keyframes companion-power-down {
@@ -2563,14 +2361,11 @@
 
     body[data-effects="off"] .hero::before,
     body[data-effects="off"] .lab-stage,
-    body[data-effects="off"] .orbit,
-    body[data-effects="off"] .core-glow,
     body[data-effects="off"] .agnes-guide-mascot {
       animation: none;
     }
 
-    body[data-effects="off"] .voice-wave i,
-    body[data-effects="off"] .agnes-guide-mascot::before {
+    body[data-effects="off"] .voice-wave i {
       animation: none;
     }
 
@@ -2632,7 +2427,6 @@
         width: min(330px, 76vw);
         margin: -42px auto 8px;
         transform: translateY(var(--core-base-y));
-        opacity: 0.78;
       }
     }
 
@@ -2672,7 +2466,6 @@
         width: min(330px, 76vw);
         margin: -42px auto 8px;
         transform: translateY(var(--core-base-y));
-        opacity: 0.78;
       }
 
       .step-grid {
@@ -3265,9 +3058,6 @@
       </div>
 
       <button class="lab-stage" id="labCore" type="button" aria-label="Wake the animated Agnes guide companion" aria-pressed="false">
-        <div class="orbit"></div>
-        <div class="orbit second"></div>
-        <div class="core-glow"></div>
           <span class="agnes-mode" id="agnesMode">AGNES // READY</span>
         <div class="agnes-guide-mascot" aria-hidden="true">
           <div class="agnes-video-stack" id="agnesVideoStack">

@@ -55,6 +55,7 @@
   const sound = get('sound'), song = get('song'), info = get('songinfo');
   const select = get('local');
   const media = 'guide_media/company/';
+  const sceneFile = (name, type) => `${media}${name}.${type}?v=platform3`;
   // The archive has three visual-effect levels. Pausing the new player
   // should not overwrite an existing preference there.
   const effects = 'mra-guide-playback-v1', core = 'agnes-setup-core-online-v1';
@@ -63,7 +64,7 @@
   const lines = {
     hello: 'Pick a character to start a scene.',
     idle: 'Pick a character to start a scene.',
-    rest: 'Quiet on the taskbar.',
+    rest: 'Quiet on platform 3.',
     wake: 'Back from a nap.',
     miku: 'Hatsune Miku · Garage band',
     agnes: 'Agnes Tachyon · Mystery potion',
@@ -104,8 +105,8 @@
     if (status.textContent !== line) status.textContent = line;
   }
   function poster(name) {
-    print.src = media + name + '.webp';
-    print.alt = name === 'rest' ? 'All three companions are resting.' :
+    print.src = sceneFile(name, 'webp');
+    print.alt = name === 'rest' ? 'All three companions are resting by the bay at dusk.' :
       'Miku on the left, Agnes in the middle and Rin on the right.';
     print.hidden = false;
   }
@@ -231,7 +232,7 @@
     });
     node.addEventListener('error', () => { if (node === video) unavailable(); });
     timeout = setTimeout(() => { if (node === video && waiting) unavailable(); }, 15000);
-    node.src = media + name + '.mp4';
+    node.src = sceneFile(name, 'mp4');
     sync();
   }
   function setAwake(value) {

@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://yk730166-create.github.io/agnes-tachyon/"><img src="guide_media/company/hello.webp" width="520" alt="Miku and Rin introducing Agnes on the field guide stage"></a>
+  <a href="https://yk730166-create.github.io/agnes-tachyon/"><img src="guide_media/company/hello.webp?v=platform3" width="520" alt="Miku, Agnes and Rin on platform 3 by the sea"></a>
   <h1>MRA</h1>
   <p>Miku, Rin and Agnes on your Windows desktop.</p>
   <p>
