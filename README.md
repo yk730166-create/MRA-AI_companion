@@ -23,6 +23,16 @@ I started this because I wanted Agnes on my desktop while I played. Then Miku an
 
 **Coming from 6.x?** Quit the old copy first. Version 7 installs alongside it. Use **Import previous settings**, review the draft, then **Save changes**. Use **Import key** for each service and **Notebook** for old notes.
 
+## Three notebooks, one chat
+
+Turn on **Notebook → Remember after I quit** and save, then tell Rin **“Remember that I play bass.”** Change AI services, then ask Rin **“What do you remember about me?”** It’s still her notebook. Miku and Agnes don’t get copies of her notes.
+
+- Recent chat stays available while the app is open, even if you change models. **Intelligence → Recent messages** controls how much goes into the next request. Zero leaves chat history out.
+- Open a character’s **Notebook** tab to review or remove their saved notes and exchanges. Turn off remembering to keep future chat in this session only.
+- **Follow the group conversation** lets the others use new exchanges for this session. It doesn’t copy their notebooks. Anything said in a shared exchange can be seen by the others.
+
+Notebook files are protected by Windows. When you use a cloud model, relevant context goes to the service you choose. Exports are readable files.
+
 ## A few things to try
 
 | Try | How it works |

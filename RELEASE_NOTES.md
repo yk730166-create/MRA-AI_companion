@@ -20,9 +20,13 @@ I kept seeing the same few seconds of a dance over and over. So I gave Miku and 
 
 [The guide](https://yk730166-create.github.io/agnes-tachyon/) now has the whole trio waiting on platform 3. Try **Rest** and watch the carriage windows light up. You’ll find the same little seaside station in the installer and the app. Tap any character on the website to start a different scene. The 32-second dance is silent unless you choose a song from your device. Adding one in the browser doesn’t change the app.
 
+Each character now has a separate notebook. If you switch from a cloud model to a local one halfway through a conversation, you can pick up where you left off. For memory across restarts, turn on **Remember after I quit** in **Notebook**. You can share new chat turns for the session without sharing anyone’s notes.
+
 Background listening stays optional. It can get a nod or a clap, but it won't pick a song or start one of these routines.
 
-I also fixed replies getting interrupted, stale provider checks, drawing controls getting cut off in the little chat window and game reactions resetting when you moved a window. The installer removes the old bundled tracks only if they're unchanged. It leaves your own files, settings and saved keys alone.
+I also fixed replies getting interrupted, setup results from the wrong service, stretched window previews and drawing controls getting cut off in the little chat window. Moving a window no longer resets game reactions. Changing reply speed leaves your chat history settings alone. Slower local models get the time you set in Intelligence.
+
+**If an older version times out during the download:** quit MRA from the tray, then [download setup](https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe) in your browser and run it. Don’t bypass a failed file or signature check. The installer removes the old bundled tracks only if they're unchanged. It leaves your own files, settings and saved keys alone.
 
 ## 7.1.1 · Follow the cursor, share the chat (build 1)
 
