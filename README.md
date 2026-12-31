@@ -11,7 +11,7 @@
 
 I wanted Agnes to hang out on my desktop while I played. Now she can watch a game with me, help me figure out an error, or sit on a cardboard box and draw a cat. If you just installed her, start with the cat.
 
-**[7.1.1 · Follow the cursor, share the chat (build 1)](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1.1)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.2 · Pick a song, pass the solo](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.2)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
 ## First five minutes
 
@@ -31,7 +31,9 @@ I wanted Agnes to hang out on my desktop while I played. Now she can watch a gam
 | Voice chat | Pick a talk key in **Voice & sound**. Hold it while speaking and release to send. |
 | A snack | Open **Characters**, pick a companion and choose **Snack**. |
 | Games | Choose specific games or allow all recognized games with exceptions. Set a limit for picture reviews. You can leave screen access off for ordinary chat. |
-| Music | Enable music reactions. The detector runs on your PC. It doesn't upload your speaker audio. |
+| A group dance | In **Characters**, pick a lead, select **Add music** and **Save changes**. Try **“Pass the solo”**. One local song plays for the group. |
+| An offline game | Try **Charades**, **Play catch** or **Direct a scene**. No key needed. |
+| Music reactions | Optional listening runs on your PC. They can nod or clap without playing a track. Your speaker audio isn't uploaded. |
 
 <details>
 <summary><strong>Which keys do I need?</strong></summary>
@@ -82,6 +84,8 @@ If you're still stuck, [send me a bug report](https://yk730166-create.github.io/
 
 **About this repo** · I keep the Windows builds in [Releases](https://github.com/yk730166-create/agnes-tachyon/releases). This repo hosts the guide, its playback files, the release history and credits. The desktop source and owner tools are private.
 
-An unofficial, non-commercial fan app by **y4x5lol**. Agnes Tachyon and Umamusume belong to Cygames and their respective rightsholders. The original desktop character pack is by [Kritzkingvoid](https://github.com/Kritzkingvoid/Desktop_Gremlin). Hatsune Miku and Kagamine Rin belong to Crypton Future Media, INC. Their models are by cham ([Piapro](https://piapro.jp/license/pcl)). The voices are community models, not official performances.
+An unofficial, non-commercial fan app by **y4x5lol**. Agnes Tachyon and Umamusume belong to Cygames and their respective rightsholders. The original desktop character pack is by [Kritzkingvoid](https://github.com/Kritzkingvoid/Desktop_Gremlin). Hatsune Miku and Kagamine Rin belong to Crypton Future Media, INC. The voices are community models, not official performances.
+
+Miku and Rin in 7.1.2 use [Substance Miku](https://sketchfab.com/3d-models/substance-miku-c82070799db14f2088691e6cd0195001) by [keiichiisozaki](https://sketchfab.com/keiichiisozaki) and [Default Rin](https://sketchfab.com/3d-models/default-rin-8fa40bb334b84d0d9e35c0ab48f3be5d) by [Project World](https://sketchfab.com/oscar3dmodel) (雨宮レン in the source file). Both models are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I adapted their poses, rigs, expressions, lighting and movement for the desktop and composed the icon and installer artwork with Agnes. Neither artist endorses MRA. Earlier 7.x builds used models by cham ([Piapro](https://piapro.jp/license/pcl)).
 
 [Project license](PROJECT_LICENSE.txt) · [Credits and notices](THIRD_PARTY_NOTICES.md) · [Asset notes](RIGHTS_AUDIT.md)

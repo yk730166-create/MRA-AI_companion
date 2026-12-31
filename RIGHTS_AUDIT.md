@@ -1,5 +1,11 @@
 # Rights Audit
 
+## 7.1.2 release contents
+
+See [the current credits](THIRD_PARTY_NOTICES.md) for the Miku and Rin models, creator links, changes and license. The Windows installer uses the app’s Rust renderer, rendered desktop characters, short effects and recorded guide answers. The old Python/Qt runtime, Desktop Gremlin executable, source models and dance tracks are not in this release. The two suggested songs are links on GitHub only.
+
+## Historical audit · 6.x
+
 Audit date: 1 August 2026. This is a practical project audit, not a substitute
 for advice from a qualified intellectual-property lawyer.
 

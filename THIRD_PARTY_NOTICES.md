@@ -1,6 +1,16 @@
 # Third-Party Notices
 
-Audit date: 1 August 2026.
+## MRA 7.1.2 · Windows
+
+Miku and Rin in 7.1.2 use [Substance Miku](https://sketchfab.com/3d-models/substance-miku-c82070799db14f2088691e6cd0195001) by [keiichiisozaki](https://sketchfab.com/keiichiisozaki) and [Default Rin](https://sketchfab.com/3d-models/default-rin-8fa40bb334b84d0d9e35c0ab48f3be5d) by [Project World](https://sketchfab.com/oscar3dmodel) (雨宮レン in the source file). Both models are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I adapted their poses, rigs, expressions, lighting and movement for the desktop and composed the icon and installer artwork with Agnes. Neither artist endorses MRA.
+
+Hatsune Miku and Kagamine Rin are characters of Crypton Future Media, INC. The model licenses apply to the models, not to the other characters, voices, recordings or software. Earlier 7.x releases used models by cham.
+
+MRA renders the supplied Agnes character pack by Kritzkingvoid (Kurt Velasco) with its own Rust renderer. This release contains the rendered character packs, short sound effects and guide answers. It does not contain the Desktop Gremlin executable, raw 3D models or dance tracks. The installer includes the full credits and license notices under `media\notices`, including `Fan-app.txt`, `Songs.txt` and `Rust.txt`.
+
+## Historical notices · August 2026
+
+The older runtime, licensing and installation notes below describe the earlier releases, not the 7.1.2 installer.
 
 This project contains or can interoperate with third-party material. Nothing
 in `PROJECT_LICENSE.txt` claims that material for y4x5lol.

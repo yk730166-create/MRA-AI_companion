@@ -4,6 +4,24 @@
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
+## 7.1.2 · Pick a song, pass the solo
+
+[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.2) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/#controls)
+
+I kept seeing the same few seconds of a dance over and over. So I gave Miku and Rin new models and longer routines, kept Agnes’s moves and took the beat detector out of the speed controls. That last bit matters when a quiet intro turns into a wall of drums.
+
+| Try this | What happens |
+| --- | --- |
+| **Characters → Add music → Save changes** | Pick a local file for the lead. MP3, WAV, FLAC and M4A are good places to start. No dance tracks come with the app. |
+| **Pass the solo** | One recording plays while the cast takes turns. Try **Dance showdown** for a different finish. |
+| **Keep playing** or **Stop dancing** | Extend a spontaneous dance or stop the group, even from another character’s chat. |
+| **Direct a scene** | Pick the prop and the ending. Give Agnes the big red button. |
+| **Charades** or **Play catch** | Short games you can play without an AI key. |
+
+Background listening stays optional. It can get a nod or a clap, but it won't pick a song or start one of these routines.
+
+I also fixed replies getting interrupted, stale provider checks, drawing controls getting cut off in the little chat window and game reactions resetting when you moved a window. The installer removes the old bundled tracks only if they're unchanged. It leaves your own files, settings and saved keys alone.
+
 ## 7.1.1 · Follow the cursor, share the chat (build 1)
 
 [Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1.1) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
