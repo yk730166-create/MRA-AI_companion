@@ -1,19 +1,19 @@
 <div align="center">
-  <a href="https://yk730166-create.github.io/agnes-tachyon/"><img src="guide_media/company/hello.webp?v=platform3" width="520" alt="Miku, Agnes and Rin on platform 3 by the sea"></a>
+  <a href="https://yk730166-create.github.io/MRA-AI_companion/"><img src="guide_media/company/hello.webp?v=platform3" width="520" alt="Miku, Agnes and Rin on platform 3 by the sea"></a>
   <h1>MRA</h1>
   <p>Miku, Rin and Agnes on your Windows desktop.</p>
   <p>
-    <strong><a href="https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe">Download for Windows</a></strong>
-    &nbsp; · &nbsp; <a href="https://yk730166-create.github.io/agnes-tachyon/">Field guide</a>
+    <strong><a href="https://github.com/yk730166-create/MRA-AI_companion/releases/latest/download/AgnesTachyonSetup.exe">Download for Windows</a></strong>
+    &nbsp; · &nbsp; <a href="https://yk730166-create.github.io/MRA-AI_companion/">Field guide</a>
     &nbsp; · &nbsp; <a href="RELEASE_NOTES.md">What changed</a>
   </p>
 </div>
 
 I started this because I wanted Agnes on my desktop while I played. Then Miku and Rin moved in. Now I have three people sitting on my taskbar and somehow I’m the one who has to find the missing cookie.
 
-**[Try them in your browser](https://yk730166-create.github.io/agnes-tachyon/)** before downloading. Tap Miku for a garage band, Rin for a sparring match or Agnes for a slightly questionable experiment. **Dance** plays a 32-second preview. Use **+ Song** if you want to hear your own track with it. The file stays in your browser.
+**[Try them in your browser](https://yk730166-create.github.io/MRA-AI_companion/)** before downloading. Tap Miku for a garage band, Rin for a sparring match or Agnes for a slightly questionable experiment. **Dance** plays a 32-second preview. Use **+ Song** if you want to hear your own track with it. The file stays in your browser.
 
-**[7.1.2 · Pick a song, pass the solo](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.2)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.2 · Pick a song, pass the solo](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.2)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
 ## First five minutes
 
@@ -61,7 +61,7 @@ You don't need every service. Start with the row that matches what you want to d
 
 For local chat, start the server, load a model and choose **Check my setup** in Intelligence. If the server needs a token, enter it in the key field.
 
-The [guided setup](https://yk730166-create.github.io/agnes-tachyon/#setup) walks through the key fields. Provider limits and costs can change. Check the provider's own dashboard for billing.
+The [guided setup](https://yk730166-create.github.io/MRA-AI_companion/#setup) walks through the key fields. Provider limits and costs can change. Check the provider's own dashboard for billing.
 
 </details>
 
@@ -71,9 +71,9 @@ The [guided setup](https://yk730166-create.github.io/agnes-tachyon/#setup) walks
 - Keys saved in the app are stored in Windows Credential Manager. Don't paste them into chat or a report.
 - When you use a cloud service, it receives the input it needs: your message, a voice recording for transcription, reply text for speech, or a picture for vision. Screen awareness is off until you enable it.
 - Local music detection is separate from the microphone. The usage monitor tracks requests and lets you limit automatic picture reviews.
-- [Ask Agnes in the guide](https://yk730166-create.github.io/agnes-tachyon/#ask-agnes) has 36 original voice recordings and updated written answers. It doesn't need your AI key.
+- [Ask Agnes in the guide](https://yk730166-create.github.io/MRA-AI_companion/#ask-agnes) has 36 original voice recordings and updated written answers. It doesn't need your AI key.
 
-Read the [privacy guide](https://yk730166-create.github.io/agnes-tachyon/#privacy) before turning on screen access.
+Read the [privacy guide](https://yk730166-create.github.io/MRA-AI_companion/#privacy) before turning on screen access.
 
 </details>
 
@@ -88,13 +88,13 @@ These are listening recommendations. Neither recording comes with MRA. You can p
 
 ## Something broke?
 
-Start with **Check my setup** or [search the fixes](https://yk730166-create.github.io/agnes-tachyon/#support). If an old copy won't start because of a `QtCore` error, run the latest installer again. You don't need to download a DLL separately.
+Start with **Check my setup** or [search the fixes](https://yk730166-create.github.io/MRA-AI_companion/#support). If an old copy won't start because of a `QtCore` error, run the latest installer again. You don't need to download a DLL separately.
 
-If you're still stuck, [send me a bug report](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=feedback). You can write directly in the private form without a GitHub account. If you draft in the guide, copy it into the form and press Send there. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
+If you're still stuck, [send me a bug report](https://yk730166-create.github.io/MRA-AI_companion/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/MRA-AI_companion/contact.html?kind=feedback). You can write directly in the private form without a GitHub account. If you draft in the guide, copy it into the form and press Send there. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
 
 ---
 
-**About this repo** · I keep the Windows builds in [Releases](https://github.com/yk730166-create/agnes-tachyon/releases). This repo hosts the guide, its playback files, the release history and credits. The desktop source and owner tools are private.
+**About this repo** · I keep the Windows builds in [Releases](https://github.com/yk730166-create/MRA-AI_companion/releases). This repo hosts the guide, its playback files, the release history and credits. The desktop source and owner tools are private.
 
 An unofficial, non-commercial fan app by **y4x5lol**. Agnes Tachyon and Umamusume belong to Cygames and their respective rightsholders. The original desktop character pack is by [Kritzkingvoid](https://github.com/Kritzkingvoid/Desktop_Gremlin). Hatsune Miku and Kagamine Rin belong to Crypton Future Media, INC. The voices are community models, not official performances.
 

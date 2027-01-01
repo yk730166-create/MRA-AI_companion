@@ -1,12 +1,12 @@
 # Release notes
 
-[Download MRA for Windows](https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe) · [All installers](https://github.com/yk730166-create/agnes-tachyon/releases) · [Setup and help](README.md)
+[Download MRA for Windows](https://github.com/yk730166-create/MRA-AI_companion/releases/latest/download/AgnesTachyonSetup.exe) · [All installers](https://github.com/yk730166-create/MRA-AI_companion/releases) · [Setup and help](README.md)
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
 ## 7.1.2 · Pick a song, pass the solo
 
-[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.2) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/#controls)
+[Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.2) · [Field guide](https://yk730166-create.github.io/MRA-AI_companion/#controls)
 
 I kept seeing the same few seconds of a dance over and over. So I gave Miku and Rin new models and longer routines, kept Agnes’s moves and took the beat detector out of the speed controls. That last bit matters when a quiet intro turns into a wall of drums.
 
@@ -18,7 +18,7 @@ I kept seeing the same few seconds of a dance over and over. So I gave Miku and 
 | **Direct a scene** | Pick the prop and the ending. Give Agnes the big red button. |
 | **Charades** or **Play catch** | Short games you can play without an AI key. |
 
-[The guide](https://yk730166-create.github.io/agnes-tachyon/) now has the whole trio waiting on platform 3. Try **Rest** and watch the carriage windows light up. You’ll find the same little seaside station in the installer and the app. Tap any character on the website to start a different scene. The 32-second dance is silent unless you choose a song from your device. Adding one in the browser doesn’t change the app.
+[The guide](https://yk730166-create.github.io/MRA-AI_companion/) now has the whole trio waiting on platform 3. Try **Rest** and watch the carriage windows light up. You’ll find the same little seaside station in the installer and the app. Tap any character on the website to start a different scene. The 32-second dance is silent unless you choose a song from your device. Adding one in the browser doesn’t change the app.
 
 Each character now has a separate notebook. If you switch from a cloud model to a local one halfway through a conversation, you can pick up where you left off. For memory across restarts, turn on **Remember after I quit** in **Notebook**. You can share new chat turns for the session without sharing anyone’s notes.
 
@@ -26,11 +26,11 @@ Background listening stays optional. It can get a nod or a clap, but it won't pi
 
 I also fixed replies getting interrupted, setup results from the wrong service, stretched window previews and drawing controls getting cut off in the little chat window. Moving a window no longer resets game reactions. Changing reply speed leaves your chat history settings alone. Slower local models get the time you set in Intelligence.
 
-**If an older version times out during the download:** quit MRA from the tray, then [download setup](https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe) in your browser and run it. Don’t bypass a failed file or signature check. The installer removes the old bundled tracks only if they're unchanged. It leaves your own files, settings and saved keys alone.
+**If an older version times out during the download:** quit MRA from the tray, then [download setup](https://github.com/yk730166-create/MRA-AI_companion/releases/latest/download/AgnesTachyonSetup.exe) in your browser and run it. Don’t bypass a failed file or signature check. The installer removes the old bundled tracks only if they're unchanged. It leaves your own files, settings and saved keys alone.
 
 ## 7.1.1 · Follow the cursor, share the chat (build 1)
 
-[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1.1) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
+[Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.1.1) · [Field guide](https://yk730166-create.github.io/MRA-AI_companion/)
 
 **Already installed 7.1.1?** Get build 1 (7.1.1.1). I accidentally included the older Miku and Rin animation files in the first installer. This one has all the new motions.
 
@@ -47,7 +47,7 @@ Optional releases now have a **Later** button. This update is required.
 
 ## 7.1.0 · Follow along
 
-[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.0) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
+[Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.0) · [Field guide](https://yk730166-create.github.io/MRA-AI_companion/)
 
 Three characters deserved a name that included everybody. It's **MRA** now, for Miku, Rin and Agnes. The installer still says **AgnesTachyonSetup.exe** so older copies can find it. You can keep your existing settings.
 
@@ -62,7 +62,7 @@ The new update window comes with this build. If you're installing it from 7.0.0,
 
 ## 7.0.0 · Room for three
 
-[Windows installer](https://github.com/yk730166-create/agnes-tachyon/releases/download/v7.0.0/AgnesTachyonSetup.exe) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/) · [Original 6.x guide](https://yk730166-create.github.io/agnes-tachyon/guide-6.html)
+[Windows installer](https://github.com/yk730166-create/MRA-AI_companion/releases/download/v7.0.0/AgnesTachyonSetup.exe) · [Field guide](https://yk730166-create.github.io/MRA-AI_companion/) · [Original 6.x guide](https://yk730166-create.github.io/MRA-AI_companion/guide-6.html)
 
 Agnes has company now. I rebuilt the Windows app in Rust, and you can invite Miku and Rin onto your desktop. If you prefer just Agnes, leave the other two unchecked.
 
@@ -82,29 +82,29 @@ Agnes has company now. I rebuilt the Windows app in Rust, and you can invite Mik
 
 | Version | Start here |
 | :--- | :--- |
-| [6.7.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.6) | A calmer desktop, the drawing workbench, and fixes for local AI. |
-| [6.7.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.3) | Quicker replies and what happens when you interrupt. |
-| [6.7.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.2) | Getting Agnes running again after a QtCore startup error. |
-| [6.6.16](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.16) | Middle-click chat and music detection. |
-| [6.6.12](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.12) | Help with a draft or an error on your screen. |
-| [6.5.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.0) | The switch to Fish Audio. |
+| [6.7.6](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.6) | A calmer desktop, the drawing workbench, and fixes for local AI. |
+| [6.7.3](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.3) | Quicker replies and what happens when you interrupt. |
+| [6.7.2](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.2) | Getting Agnes running again after a QtCore startup error. |
+| [6.6.16](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.16) | Middle-click chat and music detection. |
+| [6.6.12](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.12) | Help with a draft or an error on your screen. |
+| [6.5.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.0) | The switch to Fish Audio. |
 
 <details>
 <summary>Browse older installers by version</summary>
 
-**6.7** &nbsp; [6.7.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.6) · [6.7.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.5) · [6.7.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.4) · [6.7.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.3) · [6.7.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.2) · [6.7.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.1) · [6.7.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.0)
+**6.7** &nbsp; [6.7.6](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.6) · [6.7.5](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.5) · [6.7.4](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.4) · [6.7.3](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.3) · [6.7.2](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.2) · [6.7.1](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.1) · [6.7.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.7.0)
 
-**6.6** &nbsp; [6.6.18](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.18) · [6.6.17](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.17) · [6.6.16](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.16) · [6.6.15](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.15) · [6.6.14](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.14) · [6.6.13](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.13) · [6.6.12](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.12) · [6.6.11](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.11) · [6.6.10](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.10) · [6.6.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.6) · [6.6.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.5) · [6.6.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.4) · [6.6.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.3) · [6.6.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.2) · [6.6.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.1) · [6.6.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.0)
+**6.6** &nbsp; [6.6.18](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.18) · [6.6.17](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.17) · [6.6.16](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.16) · [6.6.15](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.15) · [6.6.14](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.14) · [6.6.13](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.13) · [6.6.12](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.12) · [6.6.11](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.11) · [6.6.10](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.10) · [6.6.6](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.6) · [6.6.5](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.5) · [6.6.4](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.4) · [6.6.3](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.3) · [6.6.2](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.2) · [6.6.1](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.1) · [6.6.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.6.0)
 
-**6.5** &nbsp; [6.5.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.6) · [6.5.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.5) · [6.5.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.4) · [6.5.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.3) · [6.5.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.2) · [6.5.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.1) · [6.5.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.0)
+**6.5** &nbsp; [6.5.6](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.6) · [6.5.5](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.5) · [6.5.4](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.4) · [6.5.3](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.3) · [6.5.2](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.2) · [6.5.1](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.1) · [6.5.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.5.0)
 
-**6.4** &nbsp; [6.4.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.4.1) · [6.4.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.4.0)
+**6.4** &nbsp; [6.4.1](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.4.1) · [6.4.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.4.0)
 
-**6.3** &nbsp; [6.3.9](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.9) · [6.3.8](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.8) · [6.3.7](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.7) · [6.3.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.6) · [6.3.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.5) · [6.3.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.4) · [6.3.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.3) · [6.3.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.2) · [6.3.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.1) · [6.3.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.0)
+**6.3** &nbsp; [6.3.9](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.9) · [6.3.8](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.8) · [6.3.7](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.7) · [6.3.6](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.6) · [6.3.5](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.5) · [6.3.4](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.4) · [6.3.3](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.3) · [6.3.2](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.2) · [6.3.1](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.1) · [6.3.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.3.0)
 
-**6.2** &nbsp; [6.2.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.2.1) · [6.2.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.2.0)
+**6.2** &nbsp; [6.2.1](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.2.1) · [6.2.0](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.2.0)
 
-**6.1** &nbsp; [6.1.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.1.2)
+**6.1** &nbsp; [6.1.2](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v6.1.2)
 
 </details>
 
