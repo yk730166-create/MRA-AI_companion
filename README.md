@@ -13,9 +13,9 @@ I started this because I wanted Agnes on my desktop while I played. Then Miku an
 
 **[Try them in your browser](https://yk730166-create.github.io/MRA-AI_companion/)** before downloading. Tap Miku for a garage band, Rin for a sparring match or Agnes for a slightly questionable experiment. **Dance** plays a 32-second preview. Use **+ Song** if you want to hear your own track with it. The file stays in your browser.
 
-**[7.1.4 · Ask us what we can do](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.4)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.5 · A friendlier pause](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.5)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
-**On 7.1.3?** Use **Check for updates** in the tray. The download is about 15 MB and only replaces `MRA.exe`.
+**On 7.1.4?** Use **Check for updates** in the tray. The download is about 15 MB and only replaces `MRA.exe`.
 
 **On 7.1.2?** Quit MRA from the tray and run [MRA-Update.exe (15 MB)](https://github.com/yk730166-create/MRA-AI_companion/releases/download/v7.1.3/MRA-Update.exe) once. The old updater still looks for our previous repository name. This reconnects it and renames `Agnes.exe` to `MRA.exe` without downloading the characters again. Then check for updates from the tray.
 

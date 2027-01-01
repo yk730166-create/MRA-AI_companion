@@ -4,6 +4,16 @@
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
+## 7.1.5 · A friendlier pause
+
+[Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.5) · About 15 MB from 7.1.4. Choose **Check for updates** in the tray.
+
+Miku and Rin kept staring straight ahead between activities. Now they tilt their heads, look around, smile and wink. The little gestures are silent, and Agnes keeps her usual rhythm.
+
+I had a few hints sending people to the wrong tab. Models and web search are in **Intelligence**. Music detection is in **Voice & sound**.
+
+Try asking any of the three “Why is my mic silent?” or “Why won’t you dance?” They now get troubleshooting steps for MRA with every supported chat provider. They can walk you through the settings, but they don’t have access to your private keys or logs.
+
 ## 7.1.4 · Ask us what we can do
 
 [Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.4) · From 7.1.3, use **Check for updates** in the tray. Only `MRA.exe` changes (about 15 MB).
