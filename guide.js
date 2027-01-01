@@ -56,7 +56,8 @@
   const select = get('local');
   const media = 'guide_media/company/';
   const sceneFile = (name, type) => {
-    const revision = ['relay', 'agnes', 'miku', 'rin', 'cheer'].includes(name) ? 'ink713' : 'platform3';
+    const revision = ['agnes', 'miku', 'rin', 'cheer'].includes(name) ? 'pace714' :
+      name === 'relay' ? 'ink713' : 'platform3';
     return `${media}${name}.${type}?v=${revision}`;
   };
   // The archive has three visual-effect levels. Pausing the new player
@@ -81,6 +82,7 @@
   let paused = !autoplay;
   let visible = !window.IntersectionObserver;
   let video = stage.querySelector('video');
+  let outgoing = null;
   let cue = '', waiting = false, blocked = false, timeout, metadataTimeout;
   let url = '', track = null, ready = false, audible = false;
   const tip = info.textContent;
@@ -119,11 +121,23 @@
   }
   function stopPlayback() {
     video.pause();
+    outgoing?.pause();
     track?.pause();
   }
-  function detach() {
+  function retire(node) {
+    node.pause();
+    node.remove();
+    node.removeAttribute('src');
+    node.load();
+  }
+  function clearOutgoing() {
+    if (outgoing) retire(outgoing);
+    outgoing = null;
+  }
+  function detach(bridge = false) {
     clearTimeout(timeout);
-    stopPlayback();
+    track?.pause();
+    if (!bridge) clearOutgoing();
     waiting = blocked = false;
     // An old load, error, or play() promise can finish after a second tap.
     // Retiring the node also invalidates all its pending event handlers.
@@ -134,9 +148,16 @@
     video.disablePictureInPicture = true;
     video.preload = 'none';
     video.setAttribute('aria-hidden', 'true');
-    previous.replaceWith(video);
-    previous.removeAttribute('src');
-    previous.load();
+    previous.before(video);
+    // Keep the last visible take on stage until its successor has a frame.
+    // Rapid taps retire unfinished loads, never the visible take.
+    if (bridge && !previous.hidden) {
+      clearOutgoing();
+      outgoing = previous;
+      if (cue === 'relay' || !mayPlay()) previous.pause();
+    } else {
+      retire(previous);
+    }
     if (track && cue === 'relay' && ready) {
       track.currentTime = 0;
       info.textContent = readyLine;
@@ -193,7 +214,7 @@
   }
   function show(name) {
     if (!Object.prototype.hasOwnProperty.call(lines, name)) return;
-    detach();
+    detach(!reduced.matches && !document.hidden && visible);
     cue = name;
     paused = false;
     waiting = true;
@@ -201,9 +222,7 @@
       voice.pause();
       if (ready) info.textContent = 'Previewing on this device.';
     }
-    if (name === 'wake') poster('rest');
-    else if (name !== 'hello') poster('idle');
-    else poster('hello');
+    if (!outgoing) poster(name === 'wake' ? 'rest' : name === 'hello' ? 'hello' : 'idle');
     controls();
     const node = video;
     node.loop = name === 'idle';
@@ -213,6 +232,7 @@
       if (node !== video || !waiting) return;
       clearTimeout(timeout);
       waiting = false;
+      clearOutgoing();
       print.hidden = true;
       node.hidden = false;
       if (!blocked) caption(lines[name]);
@@ -275,6 +295,12 @@
       return;
     }
     setAwake(true);
+    if (cue === button.dataset.cue && !video.ended) {
+      paused = false;
+      controls();
+      sync();
+      return;
+    }
     show(button.dataset.cue);
   }
   for (const button of actors) button.onclick = () => react(button);
