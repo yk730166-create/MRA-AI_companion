@@ -13,11 +13,13 @@ I started this because I wanted Agnes on my desktop while I played. Then Miku an
 
 **[Try them in your browser](https://yk730166-create.github.io/MRA-AI_companion/)** before downloading. Tap Miku for a garage band, Rin for a sparring match or Agnes for a slightly questionable experiment. **Dance** plays a 32-second preview. Use **+ Song** if you want to hear your own track with it. The file stays in your browser.
 
-**[7.1.2 · Pick a song, pass the solo](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.2)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.3 · Smaller updates](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.3)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+
+**Already on 7.1.2?** Quit MRA from the tray and run [MRA-Update.exe (15 MB)](https://github.com/yk730166-create/MRA-AI_companion/releases/download/v7.1.3/MRA-Update.exe) once. The old updater still looks for our previous repository name. This reconnects it and renames `Agnes.exe` to `MRA.exe` without downloading the characters again.
 
 ## First five minutes
 
-1. Run **AgnesTachyonSetup.exe**. If you're on the Releases page, that's the only file you need. The app reads `update-manifest.json` itself.
+1. For a new install, an older version or a repair, run **AgnesTachyonSetup.exe**. MRA reads `update-manifest.json` itself.
 2. Choose **Agnes, Miku, Rin** or a mix. Open **Intelligence**, pick an AI and run **Check my setup**. You can start with text and set up voice later.
 3. **Middle-click any character** outside a game. Type a message and press <kbd>Enter</kbd>. Pick a name to switch speakers in the same conversation. Only the person you pick answers. Middle-click them again to close chat.
 

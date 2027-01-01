@@ -4,6 +4,14 @@
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
+## 7.1.3 · Smaller updates
+
+[Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.3) · [New guide address](https://yk730166-create.github.io/MRA-AI_companion/)
+
+On 7.1.2, quit MRA from the tray and run [MRA-Update.exe](https://github.com/yk730166-create/MRA-AI_companion/releases/download/v7.1.3/MRA-Update.exe) once. That's about 15 MB instead of 844 MB. The app is now `MRA.exe`. Only the app changed, so the installer checks the other 64 files and leaves them in place.
+
+The repository changed names. That broke old guide bookmarks and the old update checker. Replace your bookmark with the link above. MRA now picks the smaller download when there's a match. For a new install, another version or a repair, use the full installer.
+
 ## 7.1.2 · Pick a song, pass the solo
 
 [Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.2) · [Field guide](https://yk730166-create.github.io/MRA-AI_companion/#controls)
