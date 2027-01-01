@@ -13,9 +13,11 @@ I started this because I wanted Agnes on my desktop while I played. Then Miku an
 
 **[Try them in your browser](https://yk730166-create.github.io/MRA-AI_companion/)** before downloading. Tap Miku for a garage band, Rin for a sparring match or Agnes for a slightly questionable experiment. **Dance** plays a 32-second preview. Use **+ Song** if you want to hear your own track with it. The file stays in your browser.
 
-**[7.1.3 · Smaller updates](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.3)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.4 · Ask us what we can do](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.4)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
-**Already on 7.1.2?** Quit MRA from the tray and run [MRA-Update.exe (15 MB)](https://github.com/yk730166-create/MRA-AI_companion/releases/download/v7.1.3/MRA-Update.exe) once. The old updater still looks for our previous repository name. This reconnects it and renames `Agnes.exe` to `MRA.exe` without downloading the characters again.
+**On 7.1.3?** Use **Check for updates** in the tray. The download is about 15 MB and only replaces `MRA.exe`.
+
+**On 7.1.2?** Quit MRA from the tray and run [MRA-Update.exe (15 MB)](https://github.com/yk730166-create/MRA-AI_companion/releases/download/v7.1.3/MRA-Update.exe) once. The old updater still looks for our previous repository name. This reconnects it and renames `Agnes.exe` to `MRA.exe` without downloading the characters again. Then check for updates from the tray.
 
 ## First five minutes
 
@@ -59,7 +61,7 @@ You don't need every service. Start with the row that matches what you want to d
 | Text chat | A key for your chosen AI, or a loaded model in **Ollama** or **LM Studio**. |
 | Talk key | A microphone and a supported speech-to-text service. A local chat model alone doesn't transcribe your voice. |
 | Spoken replies | Your own **Fish Audio** key. Optional free test tier, subject to fair-use limits. Each singer has a separate voice. |
-| Questions about the screen | Screen permission and a model that accepts images. |
+| Questions about the screen | Enable **Awareness → One-window questions**. Pick a model that accepts images in **Intelligence → Vision model**, then save. Ask “What do you see?” to preview the window. |
 
 For local chat, start the server, load a model and choose **Check my setup** in Intelligence. If the server needs a token, enter it in the key field.
 

@@ -4,6 +4,16 @@
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
+## 7.1.4 · Ask us what we can do
+
+[Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.4) · From 7.1.3, use **Check for updates** in the tray. Only `MRA.exe` changes (about 15 MB).
+
+“Can you see my screen?” checks your settings. “What do you see?” opens a preview if you've enabled one-window questions. Nothing gets shared until you approve it. I also fixed a case where asking for help with selected text opened the wrong preview.
+
+All three companions now get the same guide to MRA's tools across providers. If you send a report twice or the inbox fills up, the app tells you what happened. On the website, tapping Agnes twice no longer restarts her scene.
+
+If a prompt says to choose a model in “Thinking”, open **Intelligence → Vision model**. That's the name in the sidebar.
+
 ## 7.1.3 · Smaller updates
 
 [Required Windows update](https://github.com/yk730166-create/MRA-AI_companion/releases/tag/v7.1.3) · [New guide address](https://yk730166-create.github.io/MRA-AI_companion/)
