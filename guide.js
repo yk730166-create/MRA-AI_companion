@@ -56,7 +56,7 @@
   const select = get('local');
   const media = 'guide_media/company/';
   const sceneFile = (name, type) => {
-    const revision = name === 'relay' ? 'circle713' : 'platform3';
+    const revision = ['relay', 'agnes', 'miku', 'rin', 'cheer'].includes(name) ? 'ink713' : 'platform3';
     return `${media}${name}.${type}?v=${revision}`;
   };
   // The archive has three visual-effect levels. Pausing the new player
@@ -84,6 +84,7 @@
   let cue = '', waiting = false, blocked = false, timeout, metadataTimeout;
   let url = '', track = null, ready = false, audible = false;
   const tip = info.textContent;
+  const readyLine = 'Song ready. Press Dance to play up to 32 seconds on this device.';
 
   function label(button, icon, text) {
     button.querySelector('use').setAttribute('href', media + 'pen.svg#' + icon);
@@ -136,7 +137,10 @@
     previous.replaceWith(video);
     previous.removeAttribute('src');
     previous.load();
-    if (track && cue === 'relay' && ready) track.currentTime = 0;
+    if (track && cue === 'relay' && ready) {
+      track.currentTime = 0;
+      info.textContent = readyLine;
+    }
     cue = '';
   }
   function still(line) {
@@ -193,7 +197,10 @@
     cue = name;
     paused = false;
     waiting = true;
-    if (name === 'relay') voice.pause();
+    if (name === 'relay') {
+      voice.pause();
+      if (ready) info.textContent = 'Previewing on this device.';
+    }
     if (name === 'wake') poster('rest');
     else if (name !== 'hello') poster('idle');
     else poster('hello');
@@ -311,7 +318,11 @@
     info.textContent = text;
     controls();
   }
-  get('clear').onclick = () => { forgetSong(); get('browse').focus(); };
+  get('clear').onclick = () => {
+    if (cue === 'relay') settle();
+    forgetSong();
+    get('browse').focus();
+  };
   get('browse').onclick = () => select.click();
   select.onchange = () => {
     const file = select.files?.[0];
@@ -334,6 +345,7 @@
     audio.volume = .3;
     const invalid = () => {
       if (track !== audio) return;
+      if (cue === 'relay') settle();
       forgetSong('Can’t play this file here. Try an MP3 or WAV.');
       setMusicOpen(true);
     };
@@ -345,12 +357,12 @@
       ready = audible = true;
       playSong();
       info.textContent = cue === 'relay' ? 'Previewing on this device.' :
-        'Song ready. Press Dance to play up to 32 seconds on this device.';
+        readyLine;
       controls();
     };
     audio.onerror = invalid;
     audio.onended = () => {
-      if (track === audio && cue === 'relay') settle();
+      if (track === audio && audio.ended && cue === 'relay') settle();
     };
     audio.src = url;
     controls();

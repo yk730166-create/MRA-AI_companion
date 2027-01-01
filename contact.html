@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#fcfaf6">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'none'; connect-src https://script.google.com/macros/s/AKfycbx_GQp8ksRpW5EaDfavv-XgbrJEBPSC9C9AsTI9rRcfDlyHkCbdT6vbrlTlq9KZM_6saw/exec https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>MRA · Write to y4x5lol</title>
 <meta name="description" content="Share feedback about Miku, Rin and Agnes, or tell me what went wrong. No GitHub sign-in required.">
 <link rel="icon" href="guide_media/company/mra.webp">
 <link rel="stylesheet" href="mra.css?v=712.2">
-<script defer src="contact.js?v=712.2"></script>
+<script defer src="contact.js?v=713.2"></script>
 </head>
 <body class="contact">
 <header>
@@ -23,28 +23,28 @@
     <p class="eyebrow">MRA <span>/</span> Field notes</p>
     <h1 id="heading">Write to me.</h1>
     <p id="help">Have a suggestion or found something broken?</p>
-    <p class="note">You can <a id="direct" href="https://script.google.com/macros/s/AKfycbx_GQp8ksRpW5EaDfavv-XgbrJEBPSC9C9AsTI9rRcfDlyHkCbdT6vbrlTlq9KZM_6saw/exec?kind=feedback&amp;surface=guide&amp;version=7.1.3" target="_blank" rel="noopener noreferrer">write directly in the private form</a>. No GitHub sign-in needed.</p>
+    <p class="note">This goes straight to my private inbox. No account needed.</p>
     <img class="companions" src="guide_media/company/hello.webp?v=platform3" alt="" width="920" height="494">
   </div>
-  <form id="letter" novalidate>
+  <form id="letter" data-endpoint="https://script.google.com/macros/s/AKfycbx_GQp8ksRpW5EaDfavv-XgbrJEBPSC9C9AsTI9rRcfDlyHkCbdT6vbrlTlq9KZM_6saw/exec" data-version="7.1.3" novalidate>
     <fieldset id="editor" disabled>
       <legend>What’s this about?</legend>
       <div class="row">
         <label><input type="radio" name="kind" value="feedback" checked> Feedback</label>
         <label><input type="radio" name="kind" value="bug"> Bug report</label>
       </div>
-      <label for="message" id="subject">Your draft</label>
+      <label for="message" id="subject">Your message</label>
       <p id="caution" class="note">Leave out passwords, keys, private chats and file paths.</p>
       <textarea name="message" rows="7" id="message" minlength="3" maxlength="6000" required aria-describedby="caution counter result" autocomplete="off"></textarea>
       <div id="counter" class="note">0 / 6,000</div>
       <div class="actions">
-        <button class="cta" type="submit" id="send"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#copy"/></svg><span>Copy draft</span></button>
-        <a id="next" target="_blank" rel="noopener noreferrer">Open form <svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#right"/></svg></a>
+        <button class="cta" type="submit" id="send"><svg aria-hidden="true" width="20" height="20" focusable="false"><use href="guide_media/company/pen.svg#letter"/></svg><span>Send feedback</span></button>
+        <button type="button" id="copy"><svg aria-hidden="true" width="20" height="20"><use href="guide_media/company/pen.svg#copy"/></svg>Copy text</button>
       </div>
     </fieldset>
     <p id="result" role="status"></p>
-    <p class="note">To send, paste your draft in the form and press <b>Send</b> there. This page doesn’t submit or store your message.</p>
-    <noscript><p>Please use the private form linked above. Choose Bug report or Feedback there.</p></noscript>
+    <p class="note">Send shares your message, category and guide version with me through Google Apps Script. No files are attached.</p>
+    <noscript><p>Enable JavaScript to send a message here.</p></noscript>
   </form>
 </section>
 </main>

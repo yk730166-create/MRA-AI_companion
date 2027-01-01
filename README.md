@@ -92,7 +92,7 @@ These are listening recommendations. Neither recording comes with MRA. You can p
 
 Start with **Check my setup** or [search the fixes](https://yk730166-create.github.io/MRA-AI_companion/#support). If an old copy won't start because of a `QtCore` error, run the latest installer again. You don't need to download a DLL separately.
 
-If you're still stuck, [send me a bug report](https://yk730166-create.github.io/MRA-AI_companion/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/MRA-AI_companion/contact.html?kind=feedback). You can write directly in the private form without a GitHub account. If you draft in the guide, copy it into the form and press Send there. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
+If you're still stuck, [send me a bug report](https://yk730166-create.github.io/MRA-AI_companion/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/MRA-AI_companion/contact.html?kind=feedback). Choose the category, type your message and press **Send**. It goes to my private inbox without a GitHub account. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
 
 ---
 
