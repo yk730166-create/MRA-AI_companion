@@ -55,7 +55,10 @@
   const sound = get('sound'), song = get('song'), info = get('songinfo');
   const select = get('local');
   const media = 'guide_media/company/';
-  const sceneFile = (name, type) => `${media}${name}.${type}?v=platform3`;
+  const sceneFile = (name, type) => {
+    const revision = name === 'relay' ? 'circle713' : 'platform3';
+    return `${media}${name}.${type}?v=${revision}`;
+  };
   // The archive has three visual-effect levels. Pausing the new player
   // should not overwrite an existing preference there.
   const effects = 'mra-guide-playback-v1', core = 'agnes-setup-core-online-v1';
